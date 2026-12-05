@@ -1,0 +1,35 @@
+import { Clock } from './components/Clock';
+import { MusicPlayer } from './components/MusicPlayer';
+import { OnlineCounter } from './components/OnlineCounter';
+import { PunjabiLogo } from './components/PunjabiLogo';
+import { TopLinks } from './components/TopLinks';
+
+const PUNJAB_BG_SRC = '/src/assets/images/punjab_2000s_background_1796456685849.jpg';
+
+export default function App() {
+  return (
+    <main className="relative isolate flex min-h-dvh flex-1 flex-col items-center justify-between overflow-hidden">
+      <div className="fixed inset-0 z-0 bg-gradient-to-b from-[#1e4b8f] via-[#9e3f2e] to-[#2c1a14]">
+        <img
+          src={PUNJAB_BG_SRC}
+          alt="2000s Punjab street scene with a brick roadside saloon, chai stall, Bajaj Chetak scooter, motorcycle, tractor, and rooftop eagle water tank"
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-cover object-center"
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/40" />
+      </div>
+
+      <Clock />
+      <OnlineCounter />
+      <TopLinks />
+
+      <div className="relative z-10 mt-[14vh] flex flex-col items-center px-6">
+        <PunjabiLogo />
+      </div>
+
+      <div className="relative z-10 mb-[8vh] flex w-full justify-center px-6">
+        <MusicPlayer />
+      </div>
+    </main>
+  );
+}
