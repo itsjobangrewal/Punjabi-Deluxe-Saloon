@@ -4,7 +4,7 @@ import { OnlineCounter } from './components/OnlineCounter';
 import { PunjabiLogo } from './components/PunjabiLogo';
 import { TopLinks } from './components/TopLinks';
 
-const PUNJAB_BG_SRC = '/src/assets/images/punjab_2000s_background_1796456685849.jpg';
+const PUNJAB_BG_SRC = `${import.meta.env.BASE_URL}src/assets/images/punjab_2000s_background_1796456685849.jpg`;
 
 export default function App() {
   return (
