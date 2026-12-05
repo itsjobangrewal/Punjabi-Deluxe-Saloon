@@ -91,6 +91,64 @@ const musicNoteFallbackIcon = (
   </svg>
 );
 
+const volumeIcon = (
+  <svg
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2.1"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+  </svg>
+);
+
+const mutedIcon = (
+  <svg
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2.1"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+    <line x1="22" y1="9" x2="16" y2="15" />
+    <line x1="16" y1="9" x2="22" y2="15" />
+  </svg>
+);
+
+const DEFAULT_TITLE = 'Deluxe Saloon — Punjabi Retro';
+const VOLUME_STORAGE_KEY = 'deluxe-saloon:volume';
+const MUTED_STORAGE_KEY = 'deluxe-saloon:muted';
+
+function readStoredVolume(): number {
+  try {
+    const raw = window.localStorage.getItem(VOLUME_STORAGE_KEY);
+    if (raw === null) return 80;
+    const parsed = Number(raw);
+    return Number.isFinite(parsed) ? Math.min(100, Math.max(0, Math.round(parsed))) : 80;
+  } catch {
+    return 80;
+  }
+}
+
+function readStoredMuted(): boolean {
+  try {
+    return window.localStorage.getItem(MUTED_STORAGE_KEY) === 'true';
+  } catch {
+    return false;
+  }
+}
+
 export function MusicPlayer() {
   const tracks = PUNJABI_RETRO_TRACKS;
   const [orderState, setOrderState] = useState<PlaybackOrderState>(() => ({
@@ -105,6 +163,8 @@ export function MusicPlayer() {
   const [duration, setDuration] = useState(tracks[0]?.durationSec ?? 0);
   const [imageFailed, setImageFailed] = useState(false);
   const [usingFallbackAudio, setUsingFallbackAudio] = useState(false);
+  const [volume, setVolume] = useState<number>(readStoredVolume);
+  const [muted, setMuted] = useState<boolean>(readStoredMuted);
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const playerRef = useRef<YTPlayerInstance | null>(null);
@@ -217,8 +277,8 @@ export function MusicPlayer() {
         const initialTrack = tracks[initialOrder.order[initialOrder.orderPos] ?? 0];
         playerRef.current = new YT.Player(containerRef.current, {
           videoId: initialTrack.youtubeId,
-          width: 640,
-          height: 360,
+          width: 200,
+          height: 200,
           playerVars: {
             controls: 0,
             disablekb: 1,
@@ -444,6 +504,112 @@ export function MusicPlayer() {
     return () => window.removeEventListener('keydown', onWindowKeyDown);
   }, [queueOpen, togglePlay]);
 
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(VOLUME_STORAGE_KEY, String(volume));
+      window.localStorage.setItem(MUTED_STORAGE_KEY, String(muted));
+    } catch {
+      // ignore storage errors
+    }
+
+    const player = playerRef.current;
+    if (player && ready) {
+      try {
+        player.setVolume?.(volume);
+        if (muted || volume === 0) {
+          player.mute?.();
+        } else {
+          player.unMute?.();
+        }
+      } catch {
+        // ignore YouTube volume errors
+      }
+    }
+
+    const audio = audioRef.current;
+    if (audio) {
+      audio.volume = volume / 100;
+      audio.muted = muted || volume === 0;
+    }
+  }, [volume, muted, ready]);
+
+  useEffect(() => {
+    document.title = playing ? `▶ ${track.title} — Deluxe Saloon` : DEFAULT_TITLE;
+    return () => {
+      document.title = DEFAULT_TITLE;
+    };
+  }, [playing, track.title]);
+
+  useEffect(() => {
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) {
+      return;
+    }
+
+    const { mediaSession } = navigator;
+    if (typeof MediaMetadata !== 'undefined') {
+      mediaSession.metadata = new MediaMetadata({
+        title: track.title,
+        artist: track.artist,
+        album: DEFAULT_TITLE,
+        artwork: track.cover
+          ? [{ src: track.cover, sizes: '512x512', type: 'image/jpeg' }]
+          : [],
+      });
+    }
+    mediaSession.playbackState = playing ? 'playing' : 'paused';
+  }, [track.title, track.artist, track.cover, playing]);
+
+  useEffect(() => {
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) {
+      return;
+    }
+
+    const { mediaSession } = navigator;
+    const handlers: Array<[MediaSessionAction, MediaSessionActionHandler]> = [
+      [
+        'play',
+        () => {
+          if (!playingRef.current) togglePlay();
+        },
+      ],
+      [
+        'pause',
+        () => {
+          if (playingRef.current) togglePlay();
+        },
+      ],
+      ['previoustrack', () => loadOrderPosition(orderStateRef.current.orderPos - 1, true)],
+      ['nexttrack', () => loadOrderPosition(orderStateRef.current.orderPos + 1, true)],
+    ];
+
+    for (const [action, handler] of handlers) {
+      try {
+        mediaSession.setActionHandler(action, handler);
+      } catch {
+        // ignore unsupported media session actions
+      }
+    }
+
+    return () => {
+      for (const [action] of handlers) {
+        try {
+          mediaSession.setActionHandler(action, null);
+        } catch {
+          // ignore cleanup errors
+        }
+      }
+    };
+  }, [togglePlay, loadOrderPosition]);
+
+  const handleToggleMute = () => {
+    if (muted) {
+      setMuted(false);
+      if (volume === 0) setVolume(80);
+    } else {
+      setMuted(true);
+    }
+  };
+
   const progress = duration > 0 ? clampProgress(currentTime / duration) : 0;
 
   return (
@@ -456,7 +622,10 @@ export function MusicPlayer() {
       data-total-tracks={tracks.length}
       data-engine={usingFallbackAudio ? 'audio-fallback' : 'youtube'}
     >
-      <div className="pointer-events-none absolute h-px w-px overflow-hidden opacity-0">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed -left-[9999px] -top-[9999px] -z-10 h-[200px] w-[200px] overflow-hidden opacity-0"
+      >
         <div ref={containerRef} />
       </div>
 
@@ -660,6 +829,37 @@ export function MusicPlayer() {
           >
             {queueIcon}
           </button>
+
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              aria-label={muted || volume === 0 ? 'Unmute' : 'Mute'}
+              aria-pressed={muted || volume === 0}
+              onClick={handleToggleMute}
+              className={`grid h-8 w-8 sm:h-9 sm:w-9 cursor-pointer place-items-center rounded-full transition active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                muted || volume === 0
+                  ? 'bg-white/25 text-white ring-1 ring-white/35'
+                  : 'text-white/70 hover:bg-white/15 hover:text-white'
+              }`}
+            >
+              {muted || volume === 0 ? mutedIcon : volumeIcon}
+            </button>
+            <input
+              type="range"
+              min={0}
+              max={100}
+              value={muted ? 0 : volume}
+              aria-label="Volume"
+              onChange={(event) => {
+                const next = Number(event.target.value);
+                setVolume(next);
+                if (next > 0 && muted) {
+                  setMuted(false);
+                }
+              }}
+              className="hidden sm:block h-1 w-14 cursor-pointer accent-white opacity-75 transition hover:opacity-100"
+            />
+          </div>
         </div>
       </div>
     </div>
