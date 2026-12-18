@@ -9,8 +9,9 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/utils/player.test.ts src/utils/queue.test.ts",
-    "typecheck": "tsc --noEmit"
+    "test": "tsx --test src/utils/player.test.ts src/utils/queue.test.ts src/utils/library.test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate-playlist.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
