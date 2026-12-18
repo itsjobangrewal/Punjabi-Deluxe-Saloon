@@ -1,0 +1,39 @@
+name: Song request
+description: Request a Punjabi retro track for the Deluxe Saloon playlist
+title: "[Song request] "
+labels: ["song-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the request! Please give as much detail as you can so the
+        track can be found and added to the playlist.
+  - type: input
+    id: title
+    attributes:
+      label: Song title
+      placeholder: e.g. Hai Mera Dil
+    validations:
+      required: true
+  - type: input
+    id: artist
+    attributes:
+      label: Artist
+      placeholder: e.g. Alfaaz
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Release year (if known)
+      placeholder: e.g. 2011
+  - type: input
+    id: link
+    attributes:
+      label: Link (YouTube / Spotify, if you have one)
+      placeholder: https://…
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      placeholder: Why this one belongs in the saloon…

@@ -1,8 +1,18 @@
-import { SPOTIFY_PLAYLIST_URL } from '../data/playlist';
+import { SONG_REQUEST_URL, SPOTIFY_PLAYLIST_URL } from '../data/meta';
 
 export function TopLinks() {
   return (
     <div className="fixed right-5 top-5 z-20 flex items-center gap-2">
+      <a
+        href={SONG_REQUEST_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hidden sm:inline-flex items-center gap-2 rounded-full text-sm font-medium text-white py-2 pl-3 pr-3.5 drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)] transition hover:opacity-80 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        aria-label="Request a song on GitHub"
+      >
+        <span aria-hidden="true">＋</span>
+        <span className="whitespace-nowrap">Request a song</span>
+      </a>
       <a
         href={SPOTIFY_PLAYLIST_URL}
         target="_blank"

@@ -7,7 +7,17 @@ import {
   type KeyboardEvent,
   type MouseEvent,
 } from 'react';
-import { PUNJABI_RETRO_TRACKS } from '../data/playlist';
+import type { Track } from '../data/meta';
+import { useKeyboardShortcuts } from '../hooks/useKeyboardShortcuts';
+import { RESUME_STORAGE_KEY, useLibraryPrefs } from '../hooks/useLibraryPrefs';
+import { useMediaSession } from '../hooks/useMediaSession';
+import {
+  filterTracks,
+  nextEndedAction,
+  parseResumeState,
+  parseTrackIdFromSearch,
+  topArtists,
+} from '../utils/library';
 import { clampProgress, formatTime, wrapTrackIndex } from '../utils/player';
 import {
   createSequentialOrder,
@@ -126,6 +136,31 @@ const mutedIcon = (
   </svg>
 );
 
+const heartIcon = (filled: boolean) => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+  </svg>
+);
+
+const repeatIcon = (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="m17 2 4 4-4 4" />
+    <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+    <path d="m7 22-4-4 4-4" />
+    <path d="M21 13v1a4 4 0 0 1-4 4H3" />
+  </svg>
+);
+
+const shareIcon = (
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <circle cx="18" cy="5" r="3" />
+    <circle cx="6" cy="12" r="3" />
+    <circle cx="18" cy="19" r="3" />
+    <path d="m8.59 13.51 6.83 3.98" />
+    <path d="m15.41 6.51-6.82 3.98" />
+  </svg>
+);
+
 const DEFAULT_TITLE = 'Deluxe Saloon — Punjabi Retro';
 const VOLUME_STORAGE_KEY = 'deluxe-saloon:volume';
 const MUTED_STORAGE_KEY = 'deluxe-saloon:muted';
@@ -150,17 +185,29 @@ function readStoredMuted(): boolean {
 }
 
 export function MusicPlayer() {
-  const tracks = PUNJABI_RETRO_TRACKS;
-  const [orderState, setOrderState] = useState<PlaybackOrderState>(() => ({
-    order: createSequentialOrder(tracks.length),
+  const [tracks, setTracks] = useState<Track[]>([]);
+  const [orderState, setOrderState] = useState<PlaybackOrderState>({
+    order: [],
     orderPos: 0,
     shuffled: false,
-  }));
+  });
+  const {
+    favouriteIds,
+    recentIds,
+    repeatMode,
+    toggleFavouriteId,
+    markPlayed,
+    cycleRepeat,
+  } = useLibraryPrefs();
+  const [searchQuery, setSearchQuery] = useState('');
+  const [artistFilter, setArtistFilter] = useState<string | null>(null);
+  const [favouritesOnly, setFavouritesOnly] = useState(false);
+  const [shareFeedback, setShareFeedback] = useState('');
   const [queueOpen, setQueueOpen] = useState(false);
   const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(tracks[0]?.durationSec ?? 0);
+  const [duration, setDuration] = useState(0);
   const [imageFailed, setImageFailed] = useState(false);
   const [usingFallbackAudio, setUsingFallbackAudio] = useState(false);
   const [volume, setVolume] = useState<number>(readStoredVolume);
@@ -174,6 +221,10 @@ export function MusicPlayer() {
   const pendingPlayRef = useRef(false);
   const triedFallbackRef = useRef(false);
   const usingFallbackAudioRef = useRef(false);
+  const pendingSeekRef = useRef(0);
+  const initialisedRef = useRef(false);
+  const repeatModeRef = useRef(repeatMode);
+  repeatModeRef.current = repeatMode;
 
   orderStateRef.current = orderState;
   playingRef.current = playing;
@@ -187,9 +238,100 @@ export function MusicPlayer() {
     [orderState.order, orderState.orderPos],
   );
 
+  const filteredTracks = useMemo(
+    () =>
+      filterTracks(tracks, {
+        query: searchQuery,
+        artist: artistFilter,
+        favouritesOnly,
+        favouriteIds,
+      }),
+    [tracks, searchQuery, artistFilter, favouritesOnly, favouriteIds],
+  );
+  const artistChips = useMemo(() => topArtists(tracks, 6), [tracks]);
+  const recentTracks = useMemo(
+    () =>
+      recentIds
+        .map((id) => tracks.find((t) => t.id === id))
+        .filter((t): t is Track => Boolean(t))
+        .slice(0, 5),
+    [recentIds, tracks],
+  );
+  const isFavourite = track ? favouriteIds.includes(track.id) : false;
+
+  useEffect(() => {
+    let cancelled = false;
+    import('../data/playlist').then(({ PUNJABI_RETRO_TRACKS }) => {
+      if (cancelled || initialisedRef.current) return;
+      initialisedRef.current = true;
+      const loaded = PUNJABI_RETRO_TRACKS;
+      const deepId = parseTrackIdFromSearch(window.location.search);
+      let resume = null;
+      try {
+        resume = parseResumeState(window.localStorage.getItem(RESUME_STORAGE_KEY));
+      } catch {
+        resume = null;
+      }
+      const chosenId = deepId ?? resume?.trackId ?? null;
+      const chosenIndex = Math.max(
+        0,
+        loaded.findIndex((t) => t.id === chosenId),
+      );
+      if (!deepId && resume && loaded[chosenIndex]?.id === resume.trackId) {
+        // Cue paused at the saved position; never autoplay with sound.
+        pendingSeekRef.current = Math.min(
+          resume.positionSec,
+          Math.max(0, loaded[chosenIndex].durationSec - 2),
+        );
+        setCurrentTime(pendingSeekRef.current);
+      }
+      setTracks(loaded);
+      setOrderState({
+        order: createSequentialOrder(loaded.length),
+        orderPos: chosenIndex,
+        shuffled: false,
+      });
+      setDuration(loaded[chosenIndex]?.durationSec ?? 0);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   useEffect(() => {
     setImageFailed(false);
-  }, [track.id]);
+  }, [track?.id]);
+
+  // Deep link: keep ?track=<id> in sync without reloading.
+  useEffect(() => {
+    if (!track) return;
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.get('track') !== track.id) {
+        url.searchParams.set('track', track.id);
+        window.history.replaceState(null, '', url);
+      }
+    } catch {
+      // ignore URL errors
+    }
+  }, [track?.id]);
+
+  // Persist resume point (track + position) as playback progresses.
+  useEffect(() => {
+    if (!track || !initialisedRef.current) return;
+    try {
+      window.localStorage.setItem(
+        RESUME_STORAGE_KEY,
+        JSON.stringify({ trackId: track.id, positionSec: Math.floor(currentTime) }),
+      );
+    } catch {
+      // ignore storage errors
+    }
+  }, [track?.id, Math.floor(currentTime / 5)]);
+
+  useEffect(() => {
+    if (playing && track) markPlayed(track.id);
+  }, [playing, track?.id, markPlayed]);
 
   const stopFallbackAudio = useCallback(() => {
     const audio = audioRef.current;
@@ -201,7 +343,7 @@ export function MusicPlayer() {
     setUsingFallbackAudio(false);
   }, []);
 
-  const startFallbackAudio = useCallback((previewUrl: string, shouldPlay: boolean) => {
+  const startFallbackAudio = useCallback((previewUrl: string, shouldPlay: boolean, startAtSec = 0) => {
     const audio = audioRef.current;
     if (!audio || !previewUrl) return;
 
@@ -214,8 +356,20 @@ export function MusicPlayer() {
     usingFallbackAudioRef.current = true;
     setUsingFallbackAudio(true);
     audio.src = previewUrl;
-    audio.currentTime = 0;
     audio.load();
+    if (startAtSec > 0) {
+      const applyStart = () => {
+        try {
+          audio.currentTime = Math.min(startAtSec, Math.max(0, (audio.duration || startAtSec) - 1));
+        } catch {
+          // ignore seek errors
+        }
+        audio.removeEventListener('loadedmetadata', applyStart);
+      };
+      audio.addEventListener('loadedmetadata', applyStart);
+    } else {
+      audio.currentTime = 0;
+    }
 
     if (shouldPlay) {
       const p = audio.play();
@@ -239,6 +393,7 @@ export function MusicPlayer() {
 
       stopFallbackAudio();
       triedFallbackRef.current = false;
+      pendingSeekRef.current = 0;
       setOrderState((prev) => ({ ...prev, orderPos: wrappedPos }));
       setCurrentTime(0);
       setDuration(nextTrack.durationSec);
@@ -262,11 +417,81 @@ export function MusicPlayer() {
   const loadOrderPosRef = useRef(loadOrderPosition);
   loadOrderPosRef.current = loadOrderPosition;
 
+  const playTrackByIndex = useCallback(
+    (trackIndex: number) => {
+      const pos = orderStateRef.current.order.indexOf(trackIndex);
+      loadOrderPosition(pos >= 0 ? pos : trackIndex, true);
+      setQueueOpen(false);
+    },
+    [loadOrderPosition],
+  );
+
+  const handleEnded = useCallback(() => {
+    const { orderPos, order } = orderStateRef.current;
+    const result = nextEndedAction(repeatModeRef.current, orderPos, order.length);
+    if (result.action === 'replay') {
+      if (usingFallbackAudioRef.current) {
+        const audio = audioRef.current;
+        if (audio) {
+          audio.currentTime = 0;
+          audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+        }
+      } else {
+        try {
+          playerRef.current?.seekTo(0, true);
+          playerRef.current?.playVideo();
+        } catch {
+          // ignore player errors
+        }
+        setCurrentTime(0);
+        setPlaying(true);
+      }
+      return;
+    }
+    if (result.action === 'advance') {
+      loadOrderPosition(result.nextOrderPos, true);
+      return;
+    }
+    // Repeat off at the end of the order: stop instead of wrapping.
+    pendingPlayRef.current = false;
+    setPlaying(false);
+  }, [loadOrderPosition]);
+
+  const handleEndedRef = useRef(handleEnded);
+  handleEndedRef.current = handleEnded;
+
+  const handleShare = useCallback(async () => {
+    if (!track) return;
+    const url = new URL(window.location.href);
+    url.searchParams.set('track', track.id);
+    const shareData = {
+      title: `${track.title} — ${track.artist}`,
+      text: `Listening to ${track.title} by ${track.artist} on Deluxe Saloon`,
+      url: url.toString(),
+    };
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+        return;
+      }
+      throw new Error('Web Share unavailable');
+    } catch {
+      try {
+        await navigator.clipboard.writeText(shareData.url);
+        setShareFeedback('Link copied');
+      } catch {
+        setShareFeedback('Copy the URL to share');
+      }
+      window.setTimeout(() => setShareFeedback(''), 2500);
+    }
+  }, [track]);
+
   const handleToggleShuffle = useCallback(() => {
     setOrderState((prev) => toggleShuffleOrder(prev, tracks.length));
   }, [tracks.length]);
 
   useEffect(() => {
+    if (tracks.length === 0) return;
     let cancelled = false;
 
     loadYouTubeIframeApi()
@@ -299,6 +524,14 @@ export function MusicPlayer() {
                 const st = orderStateRef.current;
                 const active = tracks[st.order[st.orderPos] ?? 0];
                 playerRef.current?.loadVideoById(active.youtubeId);
+              } else if (pendingSeekRef.current > 0) {
+                // Resume: cue paused at the saved position.
+                try {
+                  playerRef.current?.seekTo(pendingSeekRef.current, true);
+                  playerRef.current?.pauseVideo();
+                } catch {
+                  // ignore seek errors
+                }
               }
             },
             onStateChange: (event) => {
@@ -317,7 +550,7 @@ export function MusicPlayer() {
                 setPlaying(false);
               } else if (event.data === states.ENDED) {
                 setPlaying(false);
-                loadOrderPosRef.current(orderStateRef.current.orderPos + 1, true);
+                handleEndedRef.current();
               }
             },
             onError: () => {
@@ -343,7 +576,7 @@ export function MusicPlayer() {
 
               if (resolution.action === 'fallback-audio' && active.previewUrl) {
                 if (wantsPlayback) {
-                  startFallbackAudio(active.previewUrl, true);
+                  startFallbackAudio(active.previewUrl, true, pendingSeekRef.current);
                 }
                 return;
               }
@@ -480,45 +713,19 @@ export function MusicPlayer() {
     }
   };
 
-  useEffect(() => {
-    const onWindowKeyDown = (event: globalThis.KeyboardEvent) => {
-      if (event.key === 'Escape' && queueOpen) {
-        setQueueOpen(false);
-        return;
-      }
-      if (event.metaKey || event.ctrlKey || event.altKey) return;
-      const target = event.target as HTMLElement | null;
-      const tag = target?.tagName?.toLowerCase();
-      if (tag === 'input' || tag === 'textarea' || tag === 'select' || target?.isContentEditable) {
-        return;
-      }
-      const key = event.key.toLowerCase();
-      if (key === 'n') {
-        loadOrderPosition(orderStateRef.current.orderPos + 1, true);
-        return;
-      }
-      if (key === 'p') {
-        loadOrderPosition(orderStateRef.current.orderPos - 1, true);
-        return;
-      }
-      if (key === 'm') {
-        setMuted((prev) => !prev);
-        return;
-      }
-      if (key === 's') {
-        handleToggleShuffle();
-        return;
-      }
-      if (event.code !== 'Space') return;
-      if (tag === 'button' || tag === 'a' || target?.getAttribute('role') === 'slider') {
-        return;
-      }
-      event.preventDefault();
-      togglePlay();
-    };
-    window.addEventListener('keydown', onWindowKeyDown);
-    return () => window.removeEventListener('keydown', onWindowKeyDown);
-  }, [queueOpen, togglePlay, loadOrderPosition, handleToggleShuffle]);
+  useKeyboardShortcuts({
+    queueOpen,
+    onCloseQueue: () => setQueueOpen(false),
+    onTogglePlay: togglePlay,
+    onNext: () => loadOrderPosition(orderStateRef.current.orderPos + 1, true),
+    onPrevious: () => loadOrderPosition(orderStateRef.current.orderPos - 1, true),
+    onToggleMute: () => setMuted((prev) => !prev),
+    onToggleShuffle: handleToggleShuffle,
+    onToggleFavourite: () => {
+      if (track) toggleFavouriteId(track.id);
+    },
+    onCycleRepeat: cycleRepeat,
+  });
 
   useEffect(() => {
     try {
@@ -550,72 +757,28 @@ export function MusicPlayer() {
   }, [volume, muted, ready]);
 
   useEffect(() => {
-    document.title = playing ? `▶ ${track.title} — Deluxe Saloon` : DEFAULT_TITLE;
+    document.title =
+      playing && track ? `▶ ${track.title} — Deluxe Saloon` : DEFAULT_TITLE;
     return () => {
       document.title = DEFAULT_TITLE;
     };
-  }, [playing, track.title]);
+  }, [playing, track?.title]);
 
-  useEffect(() => {
-    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) {
-      return;
-    }
-
-    const { mediaSession } = navigator;
-    if (typeof MediaMetadata !== 'undefined') {
-      mediaSession.metadata = new MediaMetadata({
-        title: track.title,
-        artist: track.artist,
-        album: DEFAULT_TITLE,
-        artwork: track.cover
-          ? [{ src: track.cover, sizes: '512x512', type: 'image/jpeg' }]
-          : [],
-      });
-    }
-    mediaSession.playbackState = playing ? 'playing' : 'paused';
-  }, [track.title, track.artist, track.cover, playing]);
-
-  useEffect(() => {
-    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) {
-      return;
-    }
-
-    const { mediaSession } = navigator;
-    const handlers: Array<[MediaSessionAction, MediaSessionActionHandler]> = [
-      [
-        'play',
-        () => {
-          if (!playingRef.current) togglePlay();
-        },
-      ],
-      [
-        'pause',
-        () => {
-          if (playingRef.current) togglePlay();
-        },
-      ],
-      ['previoustrack', () => loadOrderPosition(orderStateRef.current.orderPos - 1, true)],
-      ['nexttrack', () => loadOrderPosition(orderStateRef.current.orderPos + 1, true)],
-    ];
-
-    for (const [action, handler] of handlers) {
-      try {
-        mediaSession.setActionHandler(action, handler);
-      } catch {
-        // ignore unsupported media session actions
-      }
-    }
-
-    return () => {
-      for (const [action] of handlers) {
-        try {
-          mediaSession.setActionHandler(action, null);
-        } catch {
-          // ignore cleanup errors
-        }
-      }
-    };
-  }, [togglePlay, loadOrderPosition]);
+  useMediaSession({
+    title: track?.title ?? DEFAULT_TITLE,
+    artist: track?.artist ?? '',
+    album: DEFAULT_TITLE,
+    cover: track?.cover,
+    playing,
+    onPlay: () => {
+      if (!playingRef.current) togglePlay();
+    },
+    onPause: () => {
+      if (playingRef.current) togglePlay();
+    },
+    onPrevious: () => loadOrderPosition(orderStateRef.current.orderPos - 1, true),
+    onNext: () => loadOrderPosition(orderStateRef.current.orderPos + 1, true),
+  });
 
   const handleToggleMute = () => {
     if (muted) {
@@ -627,6 +790,18 @@ export function MusicPlayer() {
   };
 
   const progress = duration > 0 ? clampProgress(currentTime / duration) : 0;
+
+  if (!track) {
+    return (
+      <div
+        className="relative w-full max-w-[38rem] rounded-full bg-white/10 backdrop-blur-2xl border border-white/20 px-6 py-4 text-center text-sm text-white/80"
+        data-testid="music-player-loading"
+        aria-live="polite"
+      >
+        Loading the saloon playlist…
+      </div>
+    );
+  }
 
   return (
     <div
@@ -667,7 +842,7 @@ export function MusicPlayer() {
         }}
         onEnded={() => {
           if (usingFallbackAudioRef.current) {
-            loadOrderPosition(orderStateRef.current.orderPos + 1, true);
+            handleEndedRef.current();
           }
         }}
       />
@@ -676,56 +851,153 @@ export function MusicPlayer() {
         <div
           id="up-next-queue"
           role="region"
-          aria-label="Up next queue"
+          aria-label="Track library"
           data-testid="queue-panel"
-          className="absolute bottom-full left-0 right-0 z-20 mb-3 rounded-3xl bg-black/55 backdrop-blur-2xl backdrop-saturate-150 border border-white/20 p-4 shadow-[0_12px_40px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.2)]"
+          className="absolute bottom-full left-0 right-0 z-20 mb-3 flex max-h-[62vh] flex-col rounded-3xl bg-black/55 backdrop-blur-2xl backdrop-saturate-150 border border-white/20 p-4 shadow-[0_12px_40px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.2)]"
         >
           <div className="mb-2.5 flex items-center justify-between px-1.5">
-            <span className="text-xs font-semibold text-white/85">Up next</span>
+            <span className="text-xs font-semibold text-white/85">Library</span>
             <span className="text-xs tabular-nums text-white/55">
               {orderState.shuffled ? 'Shuffled · ' : ''}
-              {tracks.length} songs
+              {filteredTracks.length} of {tracks.length} songs
             </span>
           </div>
 
-          <div className="flex flex-col gap-1" data-testid="queue-items">
-            {upcomingQueue.map((item, idx) => {
-              const queuedTrack = tracks[item.trackIndex];
-              if (!queuedTrack) return null;
+          <input
+            type="search"
+            value={searchQuery}
+            onChange={(event) => setSearchQuery(event.target.value)}
+            placeholder="Search title or artist…"
+            aria-label="Search tracks by title or artist"
+            className="mb-2.5 w-full rounded-full bg-white/10 border border-white/15 px-4 py-2 text-sm text-white placeholder:text-white/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          />
+
+          <div className="mb-2.5 flex flex-wrap gap-1.5" role="group" aria-label="Track collections">
+            <button
+              type="button"
+              aria-pressed={!artistFilter && !favouritesOnly}
+              onClick={() => {
+                setArtistFilter(null);
+                setFavouritesOnly(false);
+              }}
+              className={`rounded-full px-3 py-1 text-xs font-medium transition focus-visible:outline-2 focus-visible:outline-white ${!artistFilter && !favouritesOnly ? 'bg-white text-black' : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              aria-pressed={favouritesOnly}
+              onClick={() => setFavouritesOnly((prev) => !prev)}
+              className={`rounded-full px-3 py-1 text-xs font-medium transition focus-visible:outline-2 focus-visible:outline-white ${favouritesOnly ? 'bg-white text-black' : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
+            >
+              ♥ Favourites ({favouriteIds.length})
+            </button>
+            {artistChips.map(({ artist, count }) => (
+              <button
+                key={artist}
+                type="button"
+                aria-pressed={artistFilter === artist}
+                onClick={() => setArtistFilter((prev) => (prev === artist ? null : artist))}
+                className={`rounded-full px-3 py-1 text-xs font-medium transition focus-visible:outline-2 focus-visible:outline-white ${artistFilter === artist ? 'bg-white text-black' : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
+              >
+                {artist} ({count})
+              </button>
+            ))}
+          </div>
+
+          {!searchQuery && !artistFilter && !favouritesOnly && recentTracks.length > 0 && (
+            <div className="mb-2.5">
+              <p className="px-1.5 pb-1 text-[11px] font-semibold uppercase tracking-wide text-white/50">
+                Recently played
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {recentTracks.map((recent) => (
+                  <button
+                    key={recent.id}
+                    type="button"
+                    onClick={() => playTrackByIndex(tracks.indexOf(recent))}
+                    aria-label={`Play ${recent.title} by ${recent.artist} again`}
+                    className="max-w-full truncate rounded-full bg-white/10 px-3 py-1 text-xs text-white/85 transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-white"
+                  >
+                    {recent.title}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="flex min-h-0 flex-col gap-1 overflow-y-auto pr-1" data-testid="queue-items">
+            {filteredTracks.length === 0 && (
+              <p className="px-2 py-4 text-center text-sm text-white/60">
+                No tracks match — try another search.
+              </p>
+            )}
+            {filteredTracks.map((listedTrack) => {
+              const listedIndex = tracks.indexOf(listedTrack);
+              const isCurrent = listedTrack.id === track.id;
+              const listedFavourite = favouriteIds.includes(listedTrack.id);
               return (
-                <button
-                  key={`${queuedTrack.id}-${item.orderPos}`}
-                  type="button"
-                  onClick={() => loadOrderPosition(item.orderPos, true)}
-                  aria-label={`Play ${queuedTrack.title} by ${queuedTrack.artist}`}
-                  className="flex w-full cursor-pointer items-center gap-3 rounded-2xl px-2 py-2 text-left transition hover:bg-white/10 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                <div
+                  key={listedTrack.id}
+                  className={`flex w-full items-center gap-1 rounded-2xl px-2 py-1.5 transition hover:bg-white/10 ${isCurrent ? 'bg-white/15 ring-1 ring-white/25' : ''}`}
                 >
-                  <span className="w-4 shrink-0 text-center text-xs tabular-nums text-white/45">
-                    {idx + 1}
-                  </span>
-                  <div className="h-9 w-9 shrink-0 overflow-hidden rounded-full bg-gradient-to-br from-rose-500 via-red-600 to-amber-500 ring-1 ring-white/15">
-                    {queuedTrack.cover ? (
-                      <img
-                        src={queuedTrack.cover}
-                        alt=""
-                        loading="lazy"
-                        decoding="async"
-                        referrerPolicy="no-referrer"
-                        className="h-full w-full object-cover"
-                      />
-                    ) : null}
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <p className="truncate text-[13px] font-medium text-white">{queuedTrack.title}</p>
-                    <p className="truncate text-[12px] text-white/65">{queuedTrack.artist}</p>
-                  </div>
-                  <span className="shrink-0 text-[11px] tabular-nums text-white/50">
-                    {formatTime(queuedTrack.durationSec)}
-                  </span>
-                </button>
+                  <button
+                    type="button"
+                    onClick={() => playTrackByIndex(listedIndex)}
+                    aria-label={`Play ${listedTrack.title} by ${listedTrack.artist}`}
+                    aria-current={isCurrent ? 'true' : undefined}
+                    className="flex min-w-0 flex-1 cursor-pointer items-center gap-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white rounded-2xl"
+                  >
+                    <div className="h-9 w-9 shrink-0 overflow-hidden rounded-full bg-gradient-to-br from-rose-500 via-red-600 to-amber-500 ring-1 ring-white/15">
+                      {listedTrack.cover ? (
+                        <img
+                          src={listedTrack.cover}
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="h-full w-full object-cover"
+                        />
+                      ) : null}
+                    </div>
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-[13px] font-medium text-white">
+                        {isCurrent ? '▶ ' : ''}
+                        {listedTrack.title}
+                      </p>
+                      <p className="truncate text-[12px] text-white/65">{listedTrack.artist}</p>
+                    </div>
+                    <span className="shrink-0 text-[11px] tabular-nums text-white/50">
+                      {formatTime(listedTrack.durationSec)}
+                    </span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => toggleFavouriteId(listedTrack.id)}
+                    aria-label={
+                      listedFavourite
+                        ? `Remove ${listedTrack.title} from favourites`
+                        : `Add ${listedTrack.title} to favourites`
+                    }
+                    aria-pressed={listedFavourite}
+                    className={`grid h-8 w-8 shrink-0 cursor-pointer place-items-center rounded-full transition hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-white ${listedFavourite ? 'text-rose-400' : 'text-white/50'}`}
+                  >
+                    {heartIcon(listedFavourite)}
+                  </button>
+                </div>
               );
             })}
           </div>
+
+          {upcomingQueue.length > 0 && (
+            <p className="px-1.5 pt-2.5 text-[11px] text-white/50">
+              Up next:{' '}
+              {upcomingQueue
+                .map((item) => tracks[item.trackIndex]?.title)
+                .filter(Boolean)
+                .join(' · ')}
+            </p>
+          )}
         </div>
       )}
 
@@ -756,12 +1028,38 @@ export function MusicPlayer() {
         </div>
 
         <div className="min-w-0 flex-1">
-          <p className="truncate text-[14px] sm:text-[15px] font-semibold text-white drop-shadow-sm" data-testid="track-title">
-            {track.title}
-          </p>
-          <p className="truncate text-[12px] sm:text-[13px] text-white/70" data-testid="track-artist">
-            {track.artist}
-          </p>
+          <div className="flex items-center gap-1">
+            <div className="min-w-0 flex-1">
+              <p className="truncate text-[14px] sm:text-[15px] font-semibold text-white drop-shadow-sm" data-testid="track-title">
+                {track.title}
+              </p>
+              <p className="truncate text-[12px] sm:text-[13px] text-white/70" data-testid="track-artist">
+                {track.artist}
+              </p>
+            </div>
+            <button
+              type="button"
+              aria-label={isFavourite ? 'Remove from favourites' : 'Add to favourites'}
+              aria-pressed={isFavourite}
+              onClick={() => toggleFavouriteId(track.id)}
+              className={`grid h-8 w-8 shrink-0 cursor-pointer place-items-center rounded-full transition hover:bg-white/15 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${isFavourite ? 'text-rose-400' : 'text-white/60'}`}
+            >
+              {heartIcon(isFavourite)}
+            </button>
+            <button
+              type="button"
+              aria-label="Share this track"
+              onClick={handleShare}
+              className="grid h-8 w-8 shrink-0 cursor-pointer place-items-center rounded-full text-white/60 transition hover:bg-white/15 hover:text-white active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              {shareIcon}
+            </button>
+          </div>
+          {shareFeedback && (
+            <p className="text-[11px] text-white/70" role="status">
+              {shareFeedback}
+            </p>
+          )}
 
           <div className="mt-1.5 sm:mt-2">
             <div
@@ -808,6 +1106,25 @@ export function MusicPlayer() {
 
           <button
             type="button"
+            aria-label={`Repeat: ${repeatMode}. Activate to change repeat mode`}
+            aria-pressed={repeatMode !== 'off'}
+            onClick={cycleRepeat}
+            className={`relative grid h-8 w-8 sm:h-9 sm:w-9 cursor-pointer place-items-center rounded-full transition active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+              repeatMode !== 'off'
+                ? 'bg-white/25 text-white ring-1 ring-white/35'
+                : 'text-white/70 hover:bg-white/15 hover:text-white'
+            }`}
+          >
+            {repeatIcon}
+            {repeatMode === 'one' && (
+              <span aria-hidden="true" className="absolute -right-0.5 -top-0.5 grid h-3.5 w-3.5 place-items-center rounded-full bg-white text-[9px] font-bold text-black">
+                1
+              </span>
+            )}
+          </button>
+
+          <button
+            type="button"
             aria-label="Previous track"
             onClick={() => loadOrderPosition(orderState.orderPos - 1, true)}
             className="grid h-8 w-8 sm:h-9 sm:w-9 cursor-pointer place-items-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
@@ -836,7 +1153,7 @@ export function MusicPlayer() {
 
           <button
             type="button"
-            aria-label="Toggle upcoming queue"
+            aria-label="Toggle track library"
             aria-expanded={queueOpen}
             aria-controls="up-next-queue"
             onClick={() => setQueueOpen((prev) => !prev)}
