@@ -1001,7 +1001,7 @@ export function MusicPlayer() {
         </div>
       )}
 
-      <div className="group relative flex items-center gap-3 sm:gap-4 rounded-full p-2.5 pr-3.5 sm:p-3 sm:pr-5 bg-white/10 backdrop-blur-2xl backdrop-saturate-150 border border-white/20 shadow-[0_8px_40px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.25)]">
+      <div className="group relative flex flex-wrap items-center gap-x-3 gap-y-2 sm:flex-nowrap sm:gap-4 rounded-[1.75rem] sm:rounded-full p-2.5 pr-3.5 sm:p-3 sm:pr-5 bg-white/10 backdrop-blur-2xl backdrop-saturate-150 border border-white/20 shadow-[0_8px_40px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.25)]">
         <div className="relative h-14 w-14 sm:h-20 sm:w-20 shrink-0">
           <div
             className="motion-safe-spin h-full w-full animate-[spin_8s_linear_infinite] overflow-hidden rounded-full shadow-lg ring-1 ring-white/20"
@@ -1089,7 +1089,7 @@ export function MusicPlayer() {
           </div>
         </div>
 
-        <div className="flex items-center gap-0.5 sm:gap-1 shrink-0">
+        <div className="flex w-full items-center justify-between gap-0.5 sm:w-auto sm:justify-start sm:gap-1 shrink-0">
           <button
             type="button"
             aria-label={orderState.shuffled ? 'Disable shuffle' : 'Enable shuffle'}
