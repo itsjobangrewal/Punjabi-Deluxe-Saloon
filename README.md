@@ -11,6 +11,8 @@
 - Media Session integration, so playback controls show up in your OS / lock screen
 - Live tab title that reflects what is playing
 - Responsive retro UI with Gurmukhi display typography
+- Installable PWA manifest (add to home screen) with social share-card metadata
+- Keyboard shortcuts: `Space` play/pause, `N` next, `P` previous, `M` mute, `S` shuffle, `Esc` close queue
 
 ## Tech stack
 
@@ -36,10 +38,11 @@ npm run build
 npm run preview
 ```
 
-Type-check with:
+Type-check and test with:
 
 ```bash
-npm run lint
+npm run typecheck
+npm test
 ```
 
 ## License
