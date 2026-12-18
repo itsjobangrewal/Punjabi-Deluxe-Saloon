@@ -1,0 +1,18 @@
+{
+  "name": "Deluxe Saloon \u2014 Punjabi Retro",
+  "short_name": "Deluxe Saloon",
+  "description": "2000s Punjabi retro bangers at a Punjab roadside saloon.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

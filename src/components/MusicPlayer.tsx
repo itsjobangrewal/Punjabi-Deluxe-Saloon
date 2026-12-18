@@ -486,15 +486,31 @@ export function MusicPlayer() {
         setQueueOpen(false);
         return;
       }
-      if (event.code !== 'Space') return;
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
       const target = event.target as HTMLElement | null;
       const tag = target?.tagName?.toLowerCase();
-      if (
-        tag === 'button' ||
-        tag === 'a' ||
-        tag === 'input' ||
-        target?.getAttribute('role') === 'slider'
-      ) {
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || target?.isContentEditable) {
+        return;
+      }
+      const key = event.key.toLowerCase();
+      if (key === 'n') {
+        loadOrderPosition(orderStateRef.current.orderPos + 1, true);
+        return;
+      }
+      if (key === 'p') {
+        loadOrderPosition(orderStateRef.current.orderPos - 1, true);
+        return;
+      }
+      if (key === 'm') {
+        setMuted((prev) => !prev);
+        return;
+      }
+      if (key === 's') {
+        handleToggleShuffle();
+        return;
+      }
+      if (event.code !== 'Space') return;
+      if (tag === 'button' || tag === 'a' || target?.getAttribute('role') === 'slider') {
         return;
       }
       event.preventDefault();
@@ -502,7 +518,7 @@ export function MusicPlayer() {
     };
     window.addEventListener('keydown', onWindowKeyDown);
     return () => window.removeEventListener('keydown', onWindowKeyDown);
-  }, [queueOpen, togglePlay]);
+  }, [queueOpen, togglePlay, loadOrderPosition, handleToggleShuffle]);
 
   useEffect(() => {
     try {
@@ -692,6 +708,8 @@ export function MusicPlayer() {
                       <img
                         src={queuedTrack.cover}
                         alt=""
+                        loading="lazy"
+                        decoding="async"
                         referrerPolicy="no-referrer"
                         className="h-full w-full object-cover"
                       />
@@ -756,6 +774,7 @@ export function MusicPlayer() {
               aria-valuemin={0}
               aria-valuemax={100}
               aria-valuenow={Math.round(progress * 100)}
+              aria-valuetext={`${formatTime(currentTime)} of ${formatTime(duration)}`}
             >
               <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 overflow-hidden rounded-full bg-white/20">
                 <div className="h-full rounded-full bg-white/90" style={{ width: `${progress * 100}%` }} />
