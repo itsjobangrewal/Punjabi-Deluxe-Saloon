@@ -4,7 +4,7 @@ import { OnlineCounter } from './components/OnlineCounter';
 import { PunjabiLogo } from './components/PunjabiLogo';
 import { TopLinks } from './components/TopLinks';
 
-const PUNJAB_BG_SRC = `${import.meta.env.BASE_URL}src/assets/images/punjab_2000s_background_1796456685849.jpg`;
+import PUNJAB_BG_SRC from './assets/images/punjab_2000s_background_1796456685849.jpg';
 
 export default function App() {
   return (
@@ -14,6 +14,8 @@ export default function App() {
           src={PUNJAB_BG_SRC}
           alt="2000s Punjab street scene with a brick roadside saloon, chai stall, Bajaj Chetak scooter, motorcycle, tractor, and rooftop eagle water tank"
           referrerPolicy="no-referrer"
+          fetchPriority="high"
+          decoding="async"
           className="h-full w-full object-cover object-center"
         />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/40" />
