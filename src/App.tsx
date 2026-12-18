@@ -3,10 +3,12 @@ import { MusicPlayer } from './components/MusicPlayer';
 import { OnlineCounter } from './components/OnlineCounter';
 import { PunjabiLogo } from './components/PunjabiLogo';
 import { TopLinks } from './components/TopLinks';
+import { useAnalytics } from './hooks/useAnalytics';
 
 import PUNJAB_BG_SRC from './assets/images/punjab_2000s_background.webp';
 
 export default function App() {
+  useAnalytics();
   return (
     <main className="relative isolate flex min-h-dvh flex-1 flex-col items-center justify-between overflow-hidden">
       <div className="fixed inset-0 z-0 bg-gradient-to-b from-[#1e4b8f] via-[#9e3f2e] to-[#2c1a14]">
