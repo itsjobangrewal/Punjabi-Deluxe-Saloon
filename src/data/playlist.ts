@@ -1,19 +1,6 @@
-export interface Track {
-  id: string;
-  title: string;
-  artist: string;
-  durationSec: number;
-  youtubeId: string;
-  fallbackYoutubeId?: string;
-  previewUrl?: string;
-  cover: string;
-  spotifyUrl: string;
-}
+import type { Track } from './meta';
 
-export const SPOTIFY_PLAYLIST_URL =
-  "https://open.spotify.com/playlist/0cwOJQUpimwUcnTtzrFLiE?si=PMb_tO5gQBSGjPM6d-Qn_w";
-
-export const PLAYLIST_TITLE = "Punjabi Retro";
+export type { Track };
 
 export const PUNJABI_RETRO_TRACKS: Track[] = [
   {
@@ -2491,8 +2478,8 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
   },
   {
     "id": "spotify:local:::Khoon+Vich+Garmi+Gary+Hothi+ft+Yo+Yo+Honey+Singh:167",
-    "title": "Khoon Vich Garmi Gary Hothi ft Yo Yo Honey Singh",
-    "artist": "",
+    "title": "Khoon Vich Garmi",
+    "artist": "Gary Hothi ft Yo Yo Honey Singh",
     "durationSec": 168,
     "youtubeId": "r3kOnYAlZFQ",
     "fallbackYoutubeId": "WF7-qAbkT1U",
