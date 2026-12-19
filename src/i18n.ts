@@ -49,9 +49,6 @@ const en = {
   saveToFavourites: 'Save to my favourites',
   savedToFavourites: 'Saved to your favourites',
   dismiss: 'Dismiss',
-  pictureInPicture: 'Picture in picture',
-  pipUnavailable:
-    'Picture in picture is not available for this player on this device.',
   eraFilter: 'Filter by era',
   eraUnknown: 'Unknown',
   play: 'Play',
@@ -122,8 +119,6 @@ const pa: Record<StringKey, string> = {
   saveToFavourites: 'ਮੇਰੇ ਪਸੰਦੀਦਾ ਵਿੱਚ ਸੰਭਾਲੋ',
   savedToFavourites: 'ਤੁਹਾਡੇ ਪਸੰਦੀਦਾ ਵਿੱਚ ਸੰਭਾਲ ਲਿਆ',
   dismiss: 'ਬੰਦ ਕਰੋ',
-  pictureInPicture: 'ਪਿਕਚਰ ਇਨ ਪਿਕਚਰ',
-  pipUnavailable: 'ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਇਸ ਪਲੇਅਰ ਲਈ ਪਿਕਚਰ ਇਨ ਪਿਕਚਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।',
   eraFilter: 'ਦੌਰ ਅਨੁਸਾਰ ਛਾਂਟੋ',
   eraUnknown: 'ਅਣਜਾਣ',
   play: 'ਚਲਾਓ',
