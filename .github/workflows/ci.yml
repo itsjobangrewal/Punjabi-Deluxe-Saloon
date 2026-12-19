@@ -35,3 +35,40 @@ jobs:
 
       - name: Build
         run: npm run build
+
+  # Mobile layout regression tests: track title/artist must stay visible
+  # with real width at phone viewports (see e2e/mobile-layout.spec.ts).
+  # Runs in parallel with `check`; playwright.config.ts builds the site
+  # and serves it via `vite preview` under the GitHub Pages base path.
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: npx playwright install --with-deps chromium
+
+      - name: Install Playwright system dependencies (browser cache hit)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: npx playwright install-deps chromium
+
+      - name: Mobile layout tests
+        run: npm run test:e2e

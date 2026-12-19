@@ -1,0 +1,73 @@
+name: Check videos
+
+# Weekly sweep for dead YouTube videos (deleted / private / embedding
+# disabled). On failure, opens or updates a single tracking issue listing
+# the dead IDs. Can also be run manually from the Actions tab.
+
+on:
+  schedule:
+    # Mondays 06:00 UTC (11:30 IST).
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check-videos
+  cancel-in-progress: false
+
+jobs:
+  check-videos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check YouTube videos
+        id: check
+        env:
+          CHECK_VIDEOS_REPORT: ${{ runner.temp }}/check-videos-report.md
+        run: |
+          set +e
+          npm run check:videos
+          code=$?
+          set -e
+          echo "exit_code=${code}" >> "$GITHUB_OUTPUT"
+          echo "check:videos exited with ${code} (0=ok, 1=dead videos, 2=inconclusive)"
+          # Do not fail here: the issue step below must run first when
+          # dead videos were found. The final step sets the job status.
+
+      - name: Open or update broken-videos issue
+        if: steps.check.outputs.exit_code == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPORT: ${{ runner.temp }}/check-videos-report.md
+        run: |
+          title="Broken YouTube videos detected"
+          existing="$(gh issue list --state open --search "in:title ${title}" \
+            --json number,title \
+            --jq "[.[] | select(.title == \"${title}\")][0].number // empty")"
+          if [ -n "${existing}" ]; then
+            echo "Updating existing issue #${existing}"
+            gh issue comment "${existing}" --body-file "${REPORT}"
+          else
+            echo "Opening a new issue"
+            gh issue create --title "${title}" --body-file "${REPORT}"
+          fi
+
+      - name: Fail if videos are dead or checks were inconclusive
+        if: steps.check.outputs.exit_code != '0'
+        run: |
+          echo "::error::check:videos exited with ${{ steps.check.outputs.exit_code }} (1=dead videos, see the tracking issue; 2=inconclusive, likely rate limiting — re-run manually)"
+          exit 1
