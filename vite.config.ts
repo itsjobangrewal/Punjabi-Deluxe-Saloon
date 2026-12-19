@@ -6,7 +6,10 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Punjabi-Deluxe-Saloon/',
+    // GitHub Pages project site by default; override with BASE_PATH when
+    // serving from a root domain. scripts/generate-track-pages.ts reads
+    // the same env var so share-card redirects stay in sync.
+    base: process.env.BASE_PATH || '/Punjabi-Deluxe-Saloon/',
     plugins: [
       react(),
       tailwindcss(),
