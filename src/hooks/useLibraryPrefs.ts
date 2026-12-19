@@ -55,6 +55,11 @@ export function useLibraryPrefs() {
     setFavouriteIds((prev) => toggleFavourite(prev, id));
   }, []);
 
+  /** Merge ids into favourites (e.g. saving a shared collection). */
+  const addFavouriteIds = useCallback((ids: readonly string[]) => {
+    setFavouriteIds((prev) => [...prev, ...ids.filter((id) => !prev.includes(id))]);
+  }, []);
+
   const markPlayed = useCallback((id: string) => {
     setRecentIds((prev) => (prev[0] === id ? prev : addRecentlyPlayed(prev, id)));
   }, []);
@@ -68,6 +73,7 @@ export function useLibraryPrefs() {
     recentIds,
     repeatMode,
     toggleFavouriteId,
+    addFavouriteIds,
     markPlayed,
     cycleRepeat,
   };
