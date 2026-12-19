@@ -14,10 +14,12 @@ export interface Track {
   previewUrl?: string;
   cover: string;
   spotifyUrl: string;
-  /** Optional release year. Not populated yet — see README "Future data work". */
+  /** Optional release year; drives the era/decade filter when present. */
   year?: number;
-  /** Optional era label (e.g. "2000s"). Not populated yet. */
+  /** Optional era label (e.g. "2000s"); used when year is absent. */
   era?: string;
+  /** Where the year/era came from (e.g. "spotify", "manual"), if known. */
+  yearSource?: string;
 }
 
 export const SPOTIFY_PLAYLIST_URL =

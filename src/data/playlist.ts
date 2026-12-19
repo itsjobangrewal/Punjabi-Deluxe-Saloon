@@ -12,7 +12,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "uQ5HoPN29Ns",
     "previewUrl": "https://p.scdn.co/mp3-preview/fe642ec53c13b55a852f220d0bfede71ce66bdd5",
     "cover": "https://i.scdn.co/image/ab67616d00001e02615066713d3f478451af90f4",
-    "spotifyUrl": "https://open.spotify.com/track/1HHEVFsKCyl6zu0WdUOXAJ"
+    "spotifyUrl": "https://open.spotify.com/track/1HHEVFsKCyl6zu0WdUOXAJ",
+    "year": 2010,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "7rnqq7955ubY95MRPiRpue",
@@ -23,7 +26,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "eJmxeswZ-yM",
     "previewUrl": "https://p.scdn.co/mp3-preview/7b6ba1b400a9dfdab8e3e2b71fdb490aefb47ff3",
     "cover": "https://i.scdn.co/image/ab67616d00001e0273b9b3765767e6f45db94b61",
-    "spotifyUrl": "https://open.spotify.com/track/7rnqq7955ubY95MRPiRpue"
+    "spotifyUrl": "https://open.spotify.com/track/7rnqq7955ubY95MRPiRpue",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "46LCN8xlXfu7zN9ddM1L2g",
@@ -45,7 +51,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "hlLpV1UKRvo",
     "previewUrl": "https://p.scdn.co/mp3-preview/e5fab291b4691aaa94c724d05c814f8b93c2759f",
     "cover": "https://i.scdn.co/image/ab67616d00001e0257cd61e193af74392718f290",
-    "spotifyUrl": "https://open.spotify.com/track/4vp2i2EKdnUxmMU7HeE9w1"
+    "spotifyUrl": "https://open.spotify.com/track/4vp2i2EKdnUxmMU7HeE9w1",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4L5nHwczW3PJVgF4NGSrWT",
@@ -56,7 +65,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "pzBpjevfcgI",
     "previewUrl": "https://p.scdn.co/mp3-preview/de9e3bfc566ace797cf1aa1d92d8573744b58193",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c447306b552db94dca017921",
-    "spotifyUrl": "https://open.spotify.com/track/4L5nHwczW3PJVgF4NGSrWT"
+    "spotifyUrl": "https://open.spotify.com/track/4L5nHwczW3PJVgF4NGSrWT",
+    "year": 2006,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4xrH6EnjztE2NOBLghvTGC",
@@ -67,18 +79,24 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "tixIb21MO5U",
     "previewUrl": "https://p.scdn.co/mp3-preview/e52fe2c364e13fad517ef5a4208a4f4a4eebba4c",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c9aa4603dcd34d2beeb60ccd",
-    "spotifyUrl": "https://open.spotify.com/track/4xrH6EnjztE2NOBLghvTGC"
+    "spotifyUrl": "https://open.spotify.com/track/4xrH6EnjztE2NOBLghvTGC",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "46r6YSPlfCESN8T8kluH3I",
     "title": "The Lost Life",
-    "artist": "A-Kay, Muzical Doctorz",
+    "artist": "A Kay, Muzical Doctorz",
     "durationSec": 276,
     "youtubeId": "b08nGvCP4h0",
     "fallbackYoutubeId": "8uy1Fy0ZT40",
     "previewUrl": "https://p.scdn.co/mp3-preview/aca5ff7db055723c6ecd3f8327c3f952462e6fd0",
     "cover": "https://i.scdn.co/image/ab67616d00001e02fc41f00a5aa81b288e15a99e",
-    "spotifyUrl": "https://open.spotify.com/track/46r6YSPlfCESN8T8kluH3I"
+    "spotifyUrl": "https://open.spotify.com/track/46r6YSPlfCESN8T8kluH3I",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2Mzw6EiLqsqX09r4eHCshk",
@@ -89,7 +107,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "s9WFN2CjcAk",
     "previewUrl": "https://p.scdn.co/mp3-preview/0176ef99ee50ad7a167e0f60cd0f5f096b1be686",
     "cover": "https://i.scdn.co/image/ab67616d00001e02135c5b77776441b2a9039fe7",
-    "spotifyUrl": "https://open.spotify.com/track/2Mzw6EiLqsqX09r4eHCshk"
+    "spotifyUrl": "https://open.spotify.com/track/2Mzw6EiLqsqX09r4eHCshk",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "7w24mecDkTH7kEaE0Ewfx7",
@@ -100,7 +121,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "OFe2hl7SSjY",
     "previewUrl": "https://p.scdn.co/mp3-preview/8f6f7638d56f790f611f3d4257986882a8930041",
     "cover": "https://i.scdn.co/image/ab67616d00001e026439ab5a45a35ccf8e95343b",
-    "spotifyUrl": "https://open.spotify.com/track/7w24mecDkTH7kEaE0Ewfx7"
+    "spotifyUrl": "https://open.spotify.com/track/7w24mecDkTH7kEaE0Ewfx7",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5yvC32U0N3aCTUR2tLIpnw",
@@ -111,7 +135,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "gwoaVMIiwjo",
     "previewUrl": "https://p.scdn.co/mp3-preview/9e6abf8b74b6389d4ee96d8be0f5707f5207522c",
     "cover": "https://i.scdn.co/image/ab67616d00001e02da44014c970c591293f9030d",
-    "spotifyUrl": "https://open.spotify.com/track/5yvC32U0N3aCTUR2tLIpnw"
+    "spotifyUrl": "https://open.spotify.com/track/5yvC32U0N3aCTUR2tLIpnw",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "0LFiXGcvOTgcGiZtN3GlOs",
@@ -122,7 +149,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "b3dzkiGTblk",
     "previewUrl": "https://p.scdn.co/mp3-preview/645870835618876f91c5ed84d2716e71e5e0f6b0",
     "cover": "https://i.scdn.co/image/ab67616d00001e022111868f81d59ec2c2501c7c",
-    "spotifyUrl": "https://open.spotify.com/track/0LFiXGcvOTgcGiZtN3GlOs"
+    "spotifyUrl": "https://open.spotify.com/track/0LFiXGcvOTgcGiZtN3GlOs",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "2JJmrJQhrQYujgRVYl7g3K",
@@ -133,18 +163,24 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "Qcfss92A5pU",
     "previewUrl": "https://p.scdn.co/mp3-preview/f82f077d18d175ddf20bc957b7fdb20feae3ec78",
     "cover": "https://i.scdn.co/image/ab67616d00001e02946df088a81c1f3487dfbfe9",
-    "spotifyUrl": "https://open.spotify.com/track/2JJmrJQhrQYujgRVYl7g3K"
+    "spotifyUrl": "https://open.spotify.com/track/2JJmrJQhrQYujgRVYl7g3K",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "0Bj0k02SXukX8NyLwuae7A",
     "title": "Mainu Single Rehna",
-    "artist": "Rajveer, Rap: Fateh",
+    "artist": "Rajveer, Fateh",
     "durationSec": 260,
     "youtubeId": "fmvP5v94vj8",
     "fallbackYoutubeId": "l3zD7xryLF4",
     "previewUrl": "https://p.scdn.co/mp3-preview/6581d5ef8b3ad17304054d1e1621c07084a8c747",
     "cover": "https://i.scdn.co/image/ab67616d00001e0229c19818dadb5481354ab336",
-    "spotifyUrl": "https://open.spotify.com/track/0Bj0k02SXukX8NyLwuae7A"
+    "spotifyUrl": "https://open.spotify.com/track/0Bj0k02SXukX8NyLwuae7A",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "6kTcEeAqOPu2WZ3miXpYAg",
@@ -155,7 +191,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "b89ZgEs23lY",
     "previewUrl": "https://p.scdn.co/mp3-preview/da015d8c5a64363dfe048134beac4d82c3e70820",
     "cover": "https://i.scdn.co/image/ab67616d00001e022dca2a0facfd05589870fbd0",
-    "spotifyUrl": "https://open.spotify.com/track/6kTcEeAqOPu2WZ3miXpYAg"
+    "spotifyUrl": "https://open.spotify.com/track/6kTcEeAqOPu2WZ3miXpYAg",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2lBdXYWJpxJS798kI9MEfU",
@@ -166,7 +205,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "P3c4-zhdOBc",
     "previewUrl": "https://p.scdn.co/mp3-preview/94622f67651ba9c094dab59434f260a23f3206e5",
     "cover": "https://i.scdn.co/image/ab67616d00001e02aff28b8269eeb3e1cf7a2af8",
-    "spotifyUrl": "https://open.spotify.com/track/2lBdXYWJpxJS798kI9MEfU"
+    "spotifyUrl": "https://open.spotify.com/track/2lBdXYWJpxJS798kI9MEfU",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "5BSLOx52g3I8I2f4vHuQLs",
@@ -188,7 +230,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "oS4O9zLC-ig",
     "previewUrl": "https://p.scdn.co/mp3-preview/595ad0d118dd363022dd3573549826c4fcca3462",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bb6cbc647441e03bcec3e31d",
-    "spotifyUrl": "https://open.spotify.com/track/3Q5BQWsUppPbExNmxZv7js"
+    "spotifyUrl": "https://open.spotify.com/track/3Q5BQWsUppPbExNmxZv7js",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "16sSdMKcYosnupvYQiMjkt",
@@ -199,7 +244,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "-xNaN6MvOOk",
     "previewUrl": "https://p.scdn.co/mp3-preview/bacaddc3b147d99f53bb97cf2a1cc0fb3624d4f7",
     "cover": "https://i.scdn.co/image/ab67616d00001e029e5384f655d34190026e18e8",
-    "spotifyUrl": "https://open.spotify.com/track/16sSdMKcYosnupvYQiMjkt"
+    "spotifyUrl": "https://open.spotify.com/track/16sSdMKcYosnupvYQiMjkt",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "6T0WOxlzexl8DJPiPHXuiH",
@@ -210,7 +258,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "nRVw9q2kmlo",
     "previewUrl": "https://p.scdn.co/mp3-preview/f1249ceccf3fa7c42e96b571c22cbabdea0143a6",
     "cover": "https://i.scdn.co/image/ab67616d00001e02030d137a19381d141b3843e6",
-    "spotifyUrl": "https://open.spotify.com/track/6T0WOxlzexl8DJPiPHXuiH"
+    "spotifyUrl": "https://open.spotify.com/track/6T0WOxlzexl8DJPiPHXuiH",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3EduPqtukJPK1GWT9RP9YM",
@@ -243,7 +294,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "nTP8f4JsHX0",
     "previewUrl": "https://p.scdn.co/mp3-preview/1b18c29e0bea25aa3881969457061f969706ab64",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e044af0dc1912a7ff98b6879",
-    "spotifyUrl": "https://open.spotify.com/track/52HEmNCNvewyByx7xofF0T"
+    "spotifyUrl": "https://open.spotify.com/track/52HEmNCNvewyByx7xofF0T",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7j4fHkqftN5HkEYiDvgMMi",
@@ -254,7 +308,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "IifPaKjkMAc",
     "previewUrl": "https://p.scdn.co/mp3-preview/47269a97d482a7091b179bf02202368ff5d4f22d",
     "cover": "https://i.scdn.co/image/ab67616d00001e026f90fdfd06639c05a91418b2",
-    "spotifyUrl": "https://open.spotify.com/track/7j4fHkqftN5HkEYiDvgMMi"
+    "spotifyUrl": "https://open.spotify.com/track/7j4fHkqftN5HkEYiDvgMMi",
+    "year": 2005,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "25KPs3vuq5V98jsEbEDUHF",
@@ -265,7 +322,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "ETSjpeHY3Mc",
     "previewUrl": "https://p.scdn.co/mp3-preview/78548e799df74ce14e574da96974f9f09313e136",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bd5212e8a618b08687b1c10a",
-    "spotifyUrl": "https://open.spotify.com/track/25KPs3vuq5V98jsEbEDUHF"
+    "spotifyUrl": "https://open.spotify.com/track/25KPs3vuq5V98jsEbEDUHF",
+    "year": 2005,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6wUUhlO9lvL2MBSYT4CMcD",
@@ -276,7 +336,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "Iv7ls3mzPOU",
     "previewUrl": "https://p.scdn.co/mp3-preview/65d8f7c26ef8943cdab1ca484df9c8d9e5131af3",
     "cover": "https://i.scdn.co/image/ab67616d00001e029ccf1759d3a0afaf047544bc",
-    "spotifyUrl": "https://open.spotify.com/track/6wUUhlO9lvL2MBSYT4CMcD"
+    "spotifyUrl": "https://open.spotify.com/track/6wUUhlO9lvL2MBSYT4CMcD",
+    "year": 2001,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2dtoowCHQk8lvRbc8oE8kJ",
@@ -287,7 +350,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "FEU-LZiZIV4",
     "previewUrl": "https://p.scdn.co/mp3-preview/0817826effb6bb05031f0a3f64373848be841139",
     "cover": "https://i.scdn.co/image/ab67616d00001e027fb7052e7e10b6dda6bf7afe",
-    "spotifyUrl": "https://open.spotify.com/track/2dtoowCHQk8lvRbc8oE8kJ"
+    "spotifyUrl": "https://open.spotify.com/track/2dtoowCHQk8lvRbc8oE8kJ",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "49LMpiHDez5K2klCarAGSF",
@@ -309,7 +375,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "N9sa6yFOzHo",
     "previewUrl": "https://p.scdn.co/mp3-preview/3093e296214248a4693dd22bcb72a753cf36da4a",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f1ca39f73289d1d7f6aeb42b",
-    "spotifyUrl": "https://open.spotify.com/track/0OzGi6ZKft4WGiz99efqzR"
+    "spotifyUrl": "https://open.spotify.com/track/0OzGi6ZKft4WGiz99efqzR",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "6R0oWSwpRfuUCsHmTlVsDw",
@@ -320,7 +389,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "2ovTi57ikMU",
     "previewUrl": "https://p.scdn.co/mp3-preview/5f3f9abb7cd6e8c128ccd10bcdf10e0024522194",
     "cover": "https://i.scdn.co/image/ab67616d00001e027931099fdc54e82c32992643",
-    "spotifyUrl": "https://open.spotify.com/track/6R0oWSwpRfuUCsHmTlVsDw"
+    "spotifyUrl": "https://open.spotify.com/track/6R0oWSwpRfuUCsHmTlVsDw",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "6qJAvuFfEYcLofKmnYj7SP",
@@ -331,7 +403,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "Wob5Tl_2Y5A",
     "previewUrl": "https://p.scdn.co/mp3-preview/81beaae5d01c0f3ccd202ec9f11c9c44ff0a8a63",
     "cover": "https://i.scdn.co/image/ab67616d00001e029ccf1759d3a0afaf047544bc",
-    "spotifyUrl": "https://open.spotify.com/track/6qJAvuFfEYcLofKmnYj7SP"
+    "spotifyUrl": "https://open.spotify.com/track/6qJAvuFfEYcLofKmnYj7SP",
+    "year": 2001,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1WEb7RFSrNoFFVTNytZ0Mc",
@@ -353,7 +428,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "4e6BzKe0Wx4",
     "previewUrl": "https://p.scdn.co/mp3-preview/c23f1b151f9fc9e8079fe7d38593c4b4c75bacaf",
     "cover": "https://i.scdn.co/image/ab67616d00001e0273c26c8eeb2418b5e3e51ddf",
-    "spotifyUrl": "https://open.spotify.com/track/4rjxprE9valokhbcSCV37e"
+    "spotifyUrl": "https://open.spotify.com/track/4rjxprE9valokhbcSCV37e",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "musicbrainz"
   },
   {
     "id": "7iLIgFrtpO4tltDnuFYJX4",
@@ -374,7 +452,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "VnW48papOVg",
     "previewUrl": "https://p.scdn.co/mp3-preview/5ff255ea9a081df257bc99fdeaa03427482417c2",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a3cf005aa751910b003be6c7",
-    "spotifyUrl": "https://open.spotify.com/track/2Mx3HoAV7o97WAF525K6aN"
+    "spotifyUrl": "https://open.spotify.com/track/2Mx3HoAV7o97WAF525K6aN",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "5OvMf7rbNZD9gVmtDfgL3h",
@@ -406,7 +487,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "EUzPUV8DH_s",
     "previewUrl": "https://p.scdn.co/mp3-preview/4deb479b8b74b8282a86d34617e94d67ae763b92",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bb6cbc647441e03bcec3e31d",
-    "spotifyUrl": "https://open.spotify.com/track/4t0gRhNfrDbIxp7LFJYMWV"
+    "spotifyUrl": "https://open.spotify.com/track/4t0gRhNfrDbIxp7LFJYMWV",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0Na9O6EMq94JuPVe6QzUSg",
@@ -439,7 +523,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "xbifvorbvsI",
     "previewUrl": "https://p.scdn.co/mp3-preview/14b6c41f14b89da794a8ac5aa75fc1cdbd004734",
     "cover": "https://i.scdn.co/image/ab67616d00001e0247a5ba49ed4cb52fd59ff9ab",
-    "spotifyUrl": "https://open.spotify.com/track/7GBhMxltd7hMjbowatiIiI"
+    "spotifyUrl": "https://open.spotify.com/track/7GBhMxltd7hMjbowatiIiI",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "4Y61gYVCnQtkDuIz42d8FQ",
@@ -450,7 +537,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "ttfkacMIF8I",
     "previewUrl": "https://p.scdn.co/mp3-preview/114191ed0a9448bee5efc8b3aa7ec62de7d1102a",
     "cover": "https://i.scdn.co/image/ab67616d00001e029ccf1759d3a0afaf047544bc",
-    "spotifyUrl": "https://open.spotify.com/track/4Y61gYVCnQtkDuIz42d8FQ"
+    "spotifyUrl": "https://open.spotify.com/track/4Y61gYVCnQtkDuIz42d8FQ",
+    "year": 2001,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6D07ElJJTN2NwDPTU4oqWb",
@@ -461,7 +551,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "zsUiOmp7LiA",
     "previewUrl": "https://p.scdn.co/mp3-preview/68fe0a946b96b6c39a860f940c76831048657f31",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ba6dcce64cb5d786ad2d1889",
-    "spotifyUrl": "https://open.spotify.com/track/6D07ElJJTN2NwDPTU4oqWb"
+    "spotifyUrl": "https://open.spotify.com/track/6D07ElJJTN2NwDPTU4oqWb",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0EB5bg115o2vtA3FkVKooW",
@@ -472,7 +565,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "6PLIY3NEW9Y",
     "previewUrl": "https://p.scdn.co/mp3-preview/f5bf291aebdd952acf41883fc4111a4239148943",
     "cover": "https://i.scdn.co/image/ab67616d00001e0273b9b3765767e6f45db94b61",
-    "spotifyUrl": "https://open.spotify.com/track/0EB5bg115o2vtA3FkVKooW"
+    "spotifyUrl": "https://open.spotify.com/track/0EB5bg115o2vtA3FkVKooW",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2RCuAP8zsLi18PtznQ5NtZ",
@@ -493,7 +589,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "6gYabXxtfqw",
     "previewUrl": "https://p.scdn.co/mp3-preview/20fcb422a7354945c382b1b03ad1735b0b169035",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a9eec0d67cbe4aa4e12ef659",
-    "spotifyUrl": "https://open.spotify.com/track/4FcknXDJ8yW2QYUl0cm6uJ"
+    "spotifyUrl": "https://open.spotify.com/track/4FcknXDJ8yW2QYUl0cm6uJ",
+    "year": 2008,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "75Ak0cit8hV604Wjlq1gf2",
@@ -504,7 +603,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "kOJejdPnXkM",
     "previewUrl": "https://p.scdn.co/mp3-preview/1a3c1f7450ef5332b8130498da18c7a088b37a35",
     "cover": "https://i.scdn.co/image/ab67616d00001e020ac4a3584ddda0528af9ec17",
-    "spotifyUrl": "https://open.spotify.com/track/75Ak0cit8hV604Wjlq1gf2"
+    "spotifyUrl": "https://open.spotify.com/track/75Ak0cit8hV604Wjlq1gf2",
+    "year": 2008,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7FjCpjLHQ7s7c5rDVwUbwh",
@@ -525,7 +627,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "MWDPYfgu7jw",
     "previewUrl": "https://p.scdn.co/mp3-preview/ee55fce58a4935ca054d9a97d2c85e1a2c65b227",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bb6cbc647441e03bcec3e31d",
-    "spotifyUrl": "https://open.spotify.com/track/0WzpfaJH1gNTtlSRHBblw2"
+    "spotifyUrl": "https://open.spotify.com/track/0WzpfaJH1gNTtlSRHBblw2",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3XESHcocJgV4QxHdeM3HRh",
@@ -535,7 +640,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "52Mdti-nIuU",
     "fallbackYoutubeId": "7ksXwq1H3eg",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d2fdaa2fefbcd8f89548cef0",
-    "spotifyUrl": "https://open.spotify.com/track/3XESHcocJgV4QxHdeM3HRh"
+    "spotifyUrl": "https://open.spotify.com/track/3XESHcocJgV4QxHdeM3HRh",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5RkUH70axJYx20KcjZyCYU",
@@ -546,7 +654,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "SDR3VOLurAE",
     "previewUrl": "https://p.scdn.co/mp3-preview/998ac372272bcda93f2109859f6145b76fdedee0",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f3da0e4404de464f1fb95d18",
-    "spotifyUrl": "https://open.spotify.com/track/5RkUH70axJYx20KcjZyCYU"
+    "spotifyUrl": "https://open.spotify.com/track/5RkUH70axJYx20KcjZyCYU",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "26mWCq6g2c44Y8FYv5B6WJ",
@@ -557,7 +668,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "AcIAMUAKCiY",
     "previewUrl": "https://p.scdn.co/mp3-preview/82d0ed20c0b2eeeb2b22e4f4a90d9c5a7edf1225",
     "cover": "https://i.scdn.co/image/ab67616d00001e021b357979ca1d5fd5bc1940bb",
-    "spotifyUrl": "https://open.spotify.com/track/26mWCq6g2c44Y8FYv5B6WJ"
+    "spotifyUrl": "https://open.spotify.com/track/26mWCq6g2c44Y8FYv5B6WJ",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7JppEoslA1B8EFBa1FRXyM",
@@ -568,7 +682,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "DzF7u7VQsQ0",
     "previewUrl": "https://p.scdn.co/mp3-preview/5cb133a3c6554e7d6d01208380a2ba344472a751",
     "cover": "https://i.scdn.co/image/ab67616d00001e026b22236dbe63ebecf62f7946",
-    "spotifyUrl": "https://open.spotify.com/track/7JppEoslA1B8EFBa1FRXyM"
+    "spotifyUrl": "https://open.spotify.com/track/7JppEoslA1B8EFBa1FRXyM",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5NHGAEcil0A9Irp80wg5Pq",
@@ -579,7 +696,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "2HxkiaDfWqw",
     "previewUrl": "https://p.scdn.co/mp3-preview/ee028528882e7654b5dfd338219a48d1daf89b79",
     "cover": "https://i.scdn.co/image/ab67616d00001e0224818ce1aae6c17c442e0d4d",
-    "spotifyUrl": "https://open.spotify.com/track/5NHGAEcil0A9Irp80wg5Pq"
+    "spotifyUrl": "https://open.spotify.com/track/5NHGAEcil0A9Irp80wg5Pq",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7qHfBZO1ZCQDWjI53l9pIA",
@@ -590,7 +710,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "ib0OgLLUJeY",
     "previewUrl": "https://p.scdn.co/mp3-preview/61870897c48c12b847a188277c16171794f2a874",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d7c26330fe44d9ac7fb43a02",
-    "spotifyUrl": "https://open.spotify.com/track/7qHfBZO1ZCQDWjI53l9pIA"
+    "spotifyUrl": "https://open.spotify.com/track/7qHfBZO1ZCQDWjI53l9pIA",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "7q7eYVerltlW2sYBuga6Mj",
@@ -601,7 +724,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "h2Iq7ZHimlA",
     "previewUrl": "https://p.scdn.co/mp3-preview/ef24f25409b06c3fc309076373d7aa4ee97167de",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ad4dde97609dfae7eb37026f",
-    "spotifyUrl": "https://open.spotify.com/track/7q7eYVerltlW2sYBuga6Mj"
+    "spotifyUrl": "https://open.spotify.com/track/7q7eYVerltlW2sYBuga6Mj",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "musicbrainz"
   },
   {
     "id": "3yRLROmAcKJBqTrdEczFB8",
@@ -612,7 +738,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "paVnkNDzoZA",
     "previewUrl": "https://p.scdn.co/mp3-preview/4bccdfb72fdd6c5b5ca4413ed440ac72001551d6",
     "cover": "https://i.scdn.co/image/ab67616d00001e0257cd61e193af74392718f290",
-    "spotifyUrl": "https://open.spotify.com/track/3yRLROmAcKJBqTrdEczFB8"
+    "spotifyUrl": "https://open.spotify.com/track/3yRLROmAcKJBqTrdEczFB8",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "11ycWR4ZYUBq6s3eUArEXI",
@@ -623,7 +752,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "ojRiXY9LTdc",
     "previewUrl": "https://p.scdn.co/mp3-preview/f77896dde8ee4d442111a59a26d06209d933f0eb",
     "cover": "https://i.scdn.co/image/ab67616d00001e0257cd61e193af74392718f290",
-    "spotifyUrl": "https://open.spotify.com/track/11ycWR4ZYUBq6s3eUArEXI"
+    "spotifyUrl": "https://open.spotify.com/track/11ycWR4ZYUBq6s3eUArEXI",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5rNSptA0YP5upiVyljBzJr",
@@ -634,7 +766,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "RhQUnzTsJlk",
     "previewUrl": "https://p.scdn.co/mp3-preview/1ae177b42cb6a9c3848496dd7b9d8cf033e63873",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bd5212e8a618b08687b1c10a",
-    "spotifyUrl": "https://open.spotify.com/track/5rNSptA0YP5upiVyljBzJr"
+    "spotifyUrl": "https://open.spotify.com/track/5rNSptA0YP5upiVyljBzJr",
+    "year": 2005,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1J2LcFOhhXbgn54CjxZz25",
@@ -645,7 +780,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "4eeEKh4h6wM",
     "previewUrl": "https://p.scdn.co/mp3-preview/ded4fa181b27568618280740e60d3da623be2208",
     "cover": "https://i.scdn.co/image/ab67616d00001e02eb384e9792893301a663a22d",
-    "spotifyUrl": "https://open.spotify.com/track/1J2LcFOhhXbgn54CjxZz25"
+    "spotifyUrl": "https://open.spotify.com/track/1J2LcFOhhXbgn54CjxZz25",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4fDVgRNSclYawZbd88tzjp",
@@ -667,7 +805,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "DCFrCX4HPO8",
     "previewUrl": "https://p.scdn.co/mp3-preview/c3596c106e08003c356f91069278d98c31923a40",
     "cover": "https://i.scdn.co/image/ab67616d00001e025ed45f9b0c9aad4d90161485",
-    "spotifyUrl": "https://open.spotify.com/track/4dnM03V0qMrO8H0ZBTFFaR"
+    "spotifyUrl": "https://open.spotify.com/track/4dnM03V0qMrO8H0ZBTFFaR",
+    "year": 2010,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "73KdBv1wjbr00x9eucZsit",
@@ -678,7 +819,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "Lehoo5XXKPc",
     "previewUrl": "https://p.scdn.co/mp3-preview/1d40a2ce0199d6ddddfba6d0020d513fa04baa14",
     "cover": "https://i.scdn.co/image/ab67616d00001e02135c5b77776441b2a9039fe7",
-    "spotifyUrl": "https://open.spotify.com/track/73KdBv1wjbr00x9eucZsit"
+    "spotifyUrl": "https://open.spotify.com/track/73KdBv1wjbr00x9eucZsit",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5TJWQcTjEioNScPFpIAXVC",
@@ -689,7 +833,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "te9GQ5_LkwY",
     "previewUrl": "https://p.scdn.co/mp3-preview/f985ec361be59e82a868e9d94f7b201119ad6960",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f3da0e4404de464f1fb95d18",
-    "spotifyUrl": "https://open.spotify.com/track/5TJWQcTjEioNScPFpIAXVC"
+    "spotifyUrl": "https://open.spotify.com/track/5TJWQcTjEioNScPFpIAXVC",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "26TW8VGvpxlydey5FvZHhl",
@@ -700,7 +847,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "31AmCGvAamY",
     "previewUrl": "https://p.scdn.co/mp3-preview/8f0baf998d31a4cbc97f13a25d9da8f46ea1a346",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e5a357c8898c9dd20c3393ec",
-    "spotifyUrl": "https://open.spotify.com/track/26TW8VGvpxlydey5FvZHhl"
+    "spotifyUrl": "https://open.spotify.com/track/26TW8VGvpxlydey5FvZHhl",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1OTzpE9IcbpfK1tqhw37SB",
@@ -722,7 +872,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "fG9pn-XrZwY",
     "previewUrl": "https://p.scdn.co/mp3-preview/7432960b5fdb6df7963e05f2c9f143b9360d4957",
     "cover": "https://i.scdn.co/image/ab67616d00001e02367ee242d8bada73b4630305",
-    "spotifyUrl": "https://open.spotify.com/track/4nPDrxKfiQBvZyz4m5dGm7"
+    "spotifyUrl": "https://open.spotify.com/track/4nPDrxKfiQBvZyz4m5dGm7",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4TAYi73MvnoCvAEqhqbduq",
@@ -733,7 +886,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "IvE41MoqJmE",
     "previewUrl": "https://p.scdn.co/mp3-preview/30e5b593e7df9bd40bcad213e526808626069e3c",
     "cover": "https://i.scdn.co/image/ab67616d00001e0274b90e5ff338c9858e73dd79",
-    "spotifyUrl": "https://open.spotify.com/track/4TAYi73MvnoCvAEqhqbduq"
+    "spotifyUrl": "https://open.spotify.com/track/4TAYi73MvnoCvAEqhqbduq",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "72IW4kA3JjfTxLhYvreSPc",
@@ -744,7 +900,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "LJSTvyOICrs",
     "previewUrl": "https://p.scdn.co/mp3-preview/defa4a6ef96e561fcfd22e17494c75fb5a356f41",
     "cover": "https://i.scdn.co/image/ab67616d00001e02825f6198f30d19b7fe77d509",
-    "spotifyUrl": "https://open.spotify.com/track/72IW4kA3JjfTxLhYvreSPc"
+    "spotifyUrl": "https://open.spotify.com/track/72IW4kA3JjfTxLhYvreSPc",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "4psVrPZy07uZTLwc3Mqz4V",
@@ -755,7 +914,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "YEf_hnXBbyI",
     "previewUrl": "https://p.scdn.co/mp3-preview/cddfe55fac23b0f31ac9d618730841c05b0555d3",
     "cover": "https://i.scdn.co/image/ab67616d00001e0257cd61e193af74392718f290",
-    "spotifyUrl": "https://open.spotify.com/track/4psVrPZy07uZTLwc3Mqz4V"
+    "spotifyUrl": "https://open.spotify.com/track/4psVrPZy07uZTLwc3Mqz4V",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0eggrcnyZPWwtHIkRLtAIU",
@@ -766,7 +928,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "oMuRoBZsReg",
     "previewUrl": "https://p.scdn.co/mp3-preview/5d28dcfbb6a8a4f480a9589f7820f3dede138c54",
     "cover": "https://i.scdn.co/image/ab67616d00001e0257cd61e193af74392718f290",
-    "spotifyUrl": "https://open.spotify.com/track/0eggrcnyZPWwtHIkRLtAIU"
+    "spotifyUrl": "https://open.spotify.com/track/0eggrcnyZPWwtHIkRLtAIU",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6Gur6cgtBYPllKX2czvmWb",
@@ -788,7 +953,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "fOLFQwY8K7U",
     "previewUrl": "https://p.scdn.co/mp3-preview/c95753b3a9277544ecb4e756a2d4d4d659478389",
     "cover": "https://i.scdn.co/image/ab67616d00001e0232d16d44fb02a86215bd1c94",
-    "spotifyUrl": "https://open.spotify.com/track/5YWkoTEUEQYU9lFl2jg4Vs"
+    "spotifyUrl": "https://open.spotify.com/track/5YWkoTEUEQYU9lFl2jg4Vs",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5ACG6R1PbFnP7WHZNVDHAi",
@@ -799,7 +967,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "hB7aD0D4xLA",
     "previewUrl": "https://p.scdn.co/mp3-preview/816e9c382357e419e7ec0c5228a05fb19b3540c3",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f39a6fa2302160901b51d0ff",
-    "spotifyUrl": "https://open.spotify.com/track/5ACG6R1PbFnP7WHZNVDHAi"
+    "spotifyUrl": "https://open.spotify.com/track/5ACG6R1PbFnP7WHZNVDHAi",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5r8jf54W6VtsR3GoEkV8V8",
@@ -810,7 +981,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "qaWajxQ7qMc",
     "previewUrl": "https://p.scdn.co/mp3-preview/6243bb2b2bf7a704bff7fe9ed6e3d1fff4f40161",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c220e2d8dbfe476a8716d50a",
-    "spotifyUrl": "https://open.spotify.com/track/5r8jf54W6VtsR3GoEkV8V8"
+    "spotifyUrl": "https://open.spotify.com/track/5r8jf54W6VtsR3GoEkV8V8",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "41wckxpAZHCVrz6F8qXfdf",
@@ -821,7 +995,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "XMyPNAtfeLw",
     "previewUrl": "https://p.scdn.co/mp3-preview/dfd625aa982791facb5e5ca9598e1519791e46b4",
     "cover": "https://i.scdn.co/image/ab67616d00001e0250ba347f9f80e3f986cfd035",
-    "spotifyUrl": "https://open.spotify.com/track/41wckxpAZHCVrz6F8qXfdf"
+    "spotifyUrl": "https://open.spotify.com/track/41wckxpAZHCVrz6F8qXfdf",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0dHivy5XyTyVUVblagKrDQ",
@@ -843,7 +1020,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "DZ1h8VWHDpY",
     "previewUrl": "https://p.scdn.co/mp3-preview/5cf3c3a95cc73c4daa382a5cb03b04f7568529fe",
     "cover": "https://i.scdn.co/image/ab67616d00001e0232d16d44fb02a86215bd1c94",
-    "spotifyUrl": "https://open.spotify.com/track/11c69hzfxZP5QlTNP77bbB"
+    "spotifyUrl": "https://open.spotify.com/track/11c69hzfxZP5QlTNP77bbB",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "2n8XTZifMrHSEkuxaYGXjL",
@@ -854,7 +1034,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "sz2uRoSwz3s",
     "previewUrl": "https://p.scdn.co/mp3-preview/9164bf11af9ac87e5ca65146f1f565f6deb11f77",
     "cover": "https://i.scdn.co/image/ab67616d00001e0232d16d44fb02a86215bd1c94",
-    "spotifyUrl": "https://open.spotify.com/track/2n8XTZifMrHSEkuxaYGXjL"
+    "spotifyUrl": "https://open.spotify.com/track/2n8XTZifMrHSEkuxaYGXjL",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3iRx9Gb1ABIKWqHoKzhxo9",
@@ -865,7 +1048,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "tdPwPT2OIdI",
     "previewUrl": "https://p.scdn.co/mp3-preview/514dfa0679654b1a87fe03f97674452f39ba007e",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e9b4776c648f4289021a4403",
-    "spotifyUrl": "https://open.spotify.com/track/3iRx9Gb1ABIKWqHoKzhxo9"
+    "spotifyUrl": "https://open.spotify.com/track/3iRx9Gb1ABIKWqHoKzhxo9",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "43f7kZ8wWnbRTsRsDc3ieb",
@@ -876,7 +1062,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "RRzmNAksTDQ",
     "previewUrl": "https://p.scdn.co/mp3-preview/1b4d1b202d8294b40543b65b4417c3333a026ff2",
     "cover": "https://i.scdn.co/image/ab67616d00001e028119811d8d775764b9a29e5e",
-    "spotifyUrl": "https://open.spotify.com/track/43f7kZ8wWnbRTsRsDc3ieb"
+    "spotifyUrl": "https://open.spotify.com/track/43f7kZ8wWnbRTsRsDc3ieb",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2N6Eb3LyZfJlslxSZ1DA4S",
@@ -887,7 +1076,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "wv4CTIkNEXc",
     "previewUrl": "https://p.scdn.co/mp3-preview/aac7b15a3ba2716c7b0b62d02a77486e0909c08e",
     "cover": "https://i.scdn.co/image/ab67616d00001e02febe898477ac37dfc93ef094",
-    "spotifyUrl": "https://open.spotify.com/track/2N6Eb3LyZfJlslxSZ1DA4S"
+    "spotifyUrl": "https://open.spotify.com/track/2N6Eb3LyZfJlslxSZ1DA4S",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4LCUFGFkTq5IzQ6XWhTXm3",
@@ -942,7 +1134,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "_-78XZ3Ap4Y",
     "previewUrl": "https://p.scdn.co/mp3-preview/8a78b697c69653cd8ea3e96c3ffb332520b2faa1",
     "cover": "https://i.scdn.co/image/ab67616d00001e024c9c938fb808f709f64385d0",
-    "spotifyUrl": "https://open.spotify.com/track/2kZxFzDpTflucQbaBSHNsi"
+    "spotifyUrl": "https://open.spotify.com/track/2kZxFzDpTflucQbaBSHNsi",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "76SE03itQtXEwZfmSHahcW",
@@ -953,7 +1148,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "RsrhJp7Dwy0",
     "previewUrl": "https://p.scdn.co/mp3-preview/3f6c2e7b1eb0e346ee9898c64f90d4220213cc44",
     "cover": "https://i.scdn.co/image/ab67616d00001e02697091b650f4e5bfbc146aa4",
-    "spotifyUrl": "https://open.spotify.com/track/76SE03itQtXEwZfmSHahcW"
+    "spotifyUrl": "https://open.spotify.com/track/76SE03itQtXEwZfmSHahcW",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4DEHUCXHYieLaia73SUKRZ",
@@ -975,12 +1173,15 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "hxMNYkLN7tI",
     "previewUrl": "https://p.scdn.co/mp3-preview/dbadc0b673d336397b5b2544356286a6fe8b8981",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a3cf005aa751910b003be6c7",
-    "spotifyUrl": "https://open.spotify.com/track/5MCgxoqq3MYb5sZ5cVtwJj"
+    "spotifyUrl": "https://open.spotify.com/track/5MCgxoqq3MYb5sZ5cVtwJj",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "0ZZYdoB7WB1O5y8hieffJW",
     "title": "Kuriyan Ya Maape",
-    "artist": "A-Kay",
+    "artist": "A Kay",
     "durationSec": 237,
     "youtubeId": "FDHDVgkeStA",
     "fallbackYoutubeId": "FEid28J2YJ0",
@@ -1008,7 +1209,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "DLP9SwGron4",
     "previewUrl": "https://p.scdn.co/mp3-preview/f3572668bad48ae3857c784827f05a8cdee9d8d0",
     "cover": "https://i.scdn.co/image/ab67616d00001e0228b6e3bb984bf15347b9f240",
-    "spotifyUrl": "https://open.spotify.com/track/1KQN3rUFOgGIhUpPlbtuAk"
+    "spotifyUrl": "https://open.spotify.com/track/1KQN3rUFOgGIhUpPlbtuAk",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "5Yghb6qqt46Fxpqqh0D4zg",
@@ -1019,7 +1223,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "fAPY3B13pDk",
     "previewUrl": "https://p.scdn.co/mp3-preview/878e88a53e528f97e8a467e9dddfd3609451ea34",
     "cover": "https://i.scdn.co/image/ab67616d00001e0254eba66ac722e93d09ec2c3f",
-    "spotifyUrl": "https://open.spotify.com/track/5Yghb6qqt46Fxpqqh0D4zg"
+    "spotifyUrl": "https://open.spotify.com/track/5Yghb6qqt46Fxpqqh0D4zg",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "12TxeF1dTrc2bxQcEl9NyA",
@@ -1030,7 +1237,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "b0v-X9pcSos",
     "previewUrl": "https://p.scdn.co/mp3-preview/9d2ed7caad8e94baa0c8c67a929ff640bef1e22b",
     "cover": "https://i.scdn.co/image/ab67616d00001e02cf3d890e09759821635e55a3",
-    "spotifyUrl": "https://open.spotify.com/track/12TxeF1dTrc2bxQcEl9NyA"
+    "spotifyUrl": "https://open.spotify.com/track/12TxeF1dTrc2bxQcEl9NyA",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1WRlTsn4UeMhIwkgOc9mj3",
@@ -1052,12 +1262,15 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "fallbackYoutubeId": "lJTRQT6nU10",
     "previewUrl": "https://p.scdn.co/mp3-preview/11732b511b57b6fbc74f662d5565b9c393cd205b",
     "cover": "https://i.scdn.co/image/ab67616d00001e02343e0ff2c00658b72353517d",
-    "spotifyUrl": "https://open.spotify.com/track/4Zp96hExiyQiwivwe1JK1d"
+    "spotifyUrl": "https://open.spotify.com/track/4Zp96hExiyQiwivwe1JK1d",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6fl0UopGl8dsj0gMn62dWh",
     "title": "Goal",
-    "artist": "Jassi Gill, Harrdy Sandhu, Girik Aman, Ammy Virk",
+    "artist": "Jassie Gill, Harrdy Sandhu, Girik Aman, Ammy Virk",
     "durationSec": 265,
     "youtubeId": "GDgA2CVOyRI",
     "fallbackYoutubeId": "yIeTNqyvtHg",
@@ -1084,7 +1297,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "EIqwSMIDG08",
     "fallbackYoutubeId": "pnpJP481uiQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e0209196e24cbe3f8a6bd6a9cc0",
-    "spotifyUrl": "https://open.spotify.com/track/21SBUUtRtPK2x2OLmZCKTP"
+    "spotifyUrl": "https://open.spotify.com/track/21SBUUtRtPK2x2OLmZCKTP",
+    "year": 2019,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4anUEeCRmtg9zy2ZuI06QG",
@@ -1094,7 +1310,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "9E2z_VRMar4",
     "fallbackYoutubeId": "UwJRHhztaME",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a62ac9b113228bcf789c9a61",
-    "spotifyUrl": "https://open.spotify.com/track/4anUEeCRmtg9zy2ZuI06QG"
+    "spotifyUrl": "https://open.spotify.com/track/4anUEeCRmtg9zy2ZuI06QG",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "1XaucXrciVTAGq06PaK4jm",
@@ -1104,7 +1323,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "RpWXheCus7o",
     "fallbackYoutubeId": "NF7IBXEVXhw",
     "cover": "https://i.scdn.co/image/ab67616d00001e0283182c1605c99108abbe0b6c",
-    "spotifyUrl": "https://open.spotify.com/track/1XaucXrciVTAGq06PaK4jm"
+    "spotifyUrl": "https://open.spotify.com/track/1XaucXrciVTAGq06PaK4jm",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0a6zRnrjmaOcqsEIFkXIhw",
@@ -1114,7 +1336,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "2eliQ_KR8yA",
     "fallbackYoutubeId": "GJ-olNB3P7Y",
     "cover": "https://i.scdn.co/image/ab67616d00001e026436b39d73ac8411abc9b3ee",
-    "spotifyUrl": "https://open.spotify.com/track/0a6zRnrjmaOcqsEIFkXIhw"
+    "spotifyUrl": "https://open.spotify.com/track/0a6zRnrjmaOcqsEIFkXIhw",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1JqKSiHGbRdKKVU2OuGJvc",
@@ -1124,7 +1349,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "-6a4vN37ioc",
     "fallbackYoutubeId": "tTP6YqZV8B0",
     "cover": "https://i.scdn.co/image/ab67616d00001e02965e4e00da53e3c700008fcc",
-    "spotifyUrl": "https://open.spotify.com/track/1JqKSiHGbRdKKVU2OuGJvc"
+    "spotifyUrl": "https://open.spotify.com/track/1JqKSiHGbRdKKVU2OuGJvc",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "4dcmTVVvdSWXriMy5Eb44y",
@@ -1134,7 +1362,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "DCIdt0I3gLw",
     "fallbackYoutubeId": "43yLxKqbo84",
     "cover": "https://i.scdn.co/image/ab67616d00001e0297c235a6ec7a38e9fffc4ef2",
-    "spotifyUrl": "https://open.spotify.com/track/4dcmTVVvdSWXriMy5Eb44y"
+    "spotifyUrl": "https://open.spotify.com/track/4dcmTVVvdSWXriMy5Eb44y",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "07WEjwbGHA79U7Ga41Ghy6",
@@ -1144,7 +1375,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "x51I9PV8B3Y",
     "fallbackYoutubeId": "80LHVJe_zi8",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ef9f479d4a2d8db6b6175cfe",
-    "spotifyUrl": "https://open.spotify.com/track/07WEjwbGHA79U7Ga41Ghy6"
+    "spotifyUrl": "https://open.spotify.com/track/07WEjwbGHA79U7Ga41Ghy6",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "5KNWHDmlDTYAtqjt8TMaTd",
@@ -1174,7 +1408,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "IRW2O4QZhgs",
     "fallbackYoutubeId": "dK2hLvHJOM0",
     "cover": "https://i.scdn.co/image/ab67616d00001e0274dcdcfee77c674e4be6fa44",
-    "spotifyUrl": "https://open.spotify.com/track/4DlZxWqx3AjpO64S42tmoH"
+    "spotifyUrl": "https://open.spotify.com/track/4DlZxWqx3AjpO64S42tmoH",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3AUFWbZFFFnuFYFsYLo9Cw",
@@ -1184,7 +1421,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "oJnANtr_M_I",
     "fallbackYoutubeId": "hiySHSdMnN4",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c14ab53e05a8133baf15baf1",
-    "spotifyUrl": "https://open.spotify.com/track/3AUFWbZFFFnuFYFsYLo9Cw"
+    "spotifyUrl": "https://open.spotify.com/track/3AUFWbZFFFnuFYFsYLo9Cw",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "0amAlHHCumTwOYyXcaEg3L",
@@ -1194,7 +1434,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "YXe-0BOgNBU",
     "fallbackYoutubeId": "M4dXIjXG4EQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e029deaf44f05c54bd3faf7ee01",
-    "spotifyUrl": "https://open.spotify.com/track/0amAlHHCumTwOYyXcaEg3L"
+    "spotifyUrl": "https://open.spotify.com/track/0amAlHHCumTwOYyXcaEg3L",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "54ocW2zskWwTwVN1GbUCTb",
@@ -1204,7 +1447,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "flFM709x8io",
     "fallbackYoutubeId": "GxBdWk4muhw",
     "cover": "https://i.scdn.co/image/ab67616d00001e02311550c97897479abf55072c",
-    "spotifyUrl": "https://open.spotify.com/track/54ocW2zskWwTwVN1GbUCTb"
+    "spotifyUrl": "https://open.spotify.com/track/54ocW2zskWwTwVN1GbUCTb",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "05piWurH9ySdGLLtICpbCl",
@@ -1224,7 +1470,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "pDtWeGp7KdI",
     "fallbackYoutubeId": "COGifdOP198",
     "cover": "https://i.scdn.co/image/ab67616d00001e024405a9f41fdc69a0341809c6",
-    "spotifyUrl": "https://open.spotify.com/track/0bSAoAXWU6xDV27TOGHBF1"
+    "spotifyUrl": "https://open.spotify.com/track/0bSAoAXWU6xDV27TOGHBF1",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5VBOCBzMVk3BsSQqxICQHf",
@@ -1234,7 +1483,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Mp95smyVY68",
     "fallbackYoutubeId": "dt2qMxfUVIU",
     "cover": "https://i.scdn.co/image/ab67616d00001e0250ba347f9f80e3f986cfd035",
-    "spotifyUrl": "https://open.spotify.com/track/5VBOCBzMVk3BsSQqxICQHf"
+    "spotifyUrl": "https://open.spotify.com/track/5VBOCBzMVk3BsSQqxICQHf",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "1X42VRdUYBKTSCoYIft6Gv",
@@ -1244,7 +1496,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Sk9UE7xEWvE",
     "fallbackYoutubeId": "5s98HIarW8A",
     "cover": "https://i.scdn.co/image/ab67616d00001e0274b90e5ff338c9858e73dd79",
-    "spotifyUrl": "https://open.spotify.com/track/1X42VRdUYBKTSCoYIft6Gv"
+    "spotifyUrl": "https://open.spotify.com/track/1X42VRdUYBKTSCoYIft6Gv",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3DGKYEp6WJrG7Mvo0bD50Q",
@@ -1254,7 +1509,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "D8HDFn_PgE4",
     "fallbackYoutubeId": "NytTQX8Up0A",
     "cover": "https://i.scdn.co/image/ab67616d00001e027691b62a6bb07172391b5b4d",
-    "spotifyUrl": "https://open.spotify.com/track/3DGKYEp6WJrG7Mvo0bD50Q"
+    "spotifyUrl": "https://open.spotify.com/track/3DGKYEp6WJrG7Mvo0bD50Q",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "64QjbEo4HWVxiuuTqaKSuD",
@@ -1274,7 +1532,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "XEbAG8BZnVM",
     "fallbackYoutubeId": "LGDIX0Kg4dg",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ae640eded12f4b60adb9991c",
-    "spotifyUrl": "https://open.spotify.com/track/5LlwJXB3YQMUBLRok521dL"
+    "spotifyUrl": "https://open.spotify.com/track/5LlwJXB3YQMUBLRok521dL",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "727QVWaQWFihE2TVhSh6BI",
@@ -1284,7 +1545,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Q3zbKSLXS9s",
     "fallbackYoutubeId": "KUKYK7B2AIo",
     "cover": "https://i.scdn.co/image/ab67616d00001e026f90fdfd06639c05a91418b2",
-    "spotifyUrl": "https://open.spotify.com/track/727QVWaQWFihE2TVhSh6BI"
+    "spotifyUrl": "https://open.spotify.com/track/727QVWaQWFihE2TVhSh6BI",
+    "year": 2005,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0Zo5nYIrvfnwTpKzIofmV7",
@@ -1294,7 +1558,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "0AJ0KuC8dCE",
     "fallbackYoutubeId": "SyR_iD5kHHI",
     "cover": "https://i.scdn.co/image/ab67616d00001e029ccf1759d3a0afaf047544bc",
-    "spotifyUrl": "https://open.spotify.com/track/0Zo5nYIrvfnwTpKzIofmV7"
+    "spotifyUrl": "https://open.spotify.com/track/0Zo5nYIrvfnwTpKzIofmV7",
+    "year": 2001,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "6alNZoLuClM6yFv3GnRANk",
@@ -1304,7 +1571,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "jKHj2n6yb-0",
     "fallbackYoutubeId": "gD8iGKEwKgM",
     "cover": "https://i.scdn.co/image/ab67616d00001e0294b6efc19e099d1e2933716a",
-    "spotifyUrl": "https://open.spotify.com/track/6alNZoLuClM6yFv3GnRANk"
+    "spotifyUrl": "https://open.spotify.com/track/6alNZoLuClM6yFv3GnRANk",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "5Rn1DPzSzUktbhuNDDJocS",
@@ -1314,7 +1584,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "WzvGrz-wNMs",
     "fallbackYoutubeId": "UJpjx0ssWHE",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e90fcaa48b7f4c2dcfe394f5",
-    "spotifyUrl": "https://open.spotify.com/track/5Rn1DPzSzUktbhuNDDJocS"
+    "spotifyUrl": "https://open.spotify.com/track/5Rn1DPzSzUktbhuNDDJocS",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3VXh3jYTW3lTxtXRnu2TKP",
@@ -1324,7 +1597,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "fbwCgt1hMD4",
     "fallbackYoutubeId": "69CEiHfS_mc",
     "cover": "https://i.scdn.co/image/ab67616d00001e026771f15ed6f80d767b8615c8",
-    "spotifyUrl": "https://open.spotify.com/track/3VXh3jYTW3lTxtXRnu2TKP"
+    "spotifyUrl": "https://open.spotify.com/track/3VXh3jYTW3lTxtXRnu2TKP",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2Kd5XhkMJBpMujQt0Xpjtn",
@@ -1334,7 +1610,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "QGyox3-Nr3s",
     "fallbackYoutubeId": "VbmlYzrJhw4",
     "cover": "https://i.scdn.co/image/ab67616d00001e029ccf1759d3a0afaf047544bc",
-    "spotifyUrl": "https://open.spotify.com/track/2Kd5XhkMJBpMujQt0Xpjtn"
+    "spotifyUrl": "https://open.spotify.com/track/2Kd5XhkMJBpMujQt0Xpjtn",
+    "year": 2001,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "4CFcBP6hbFpmUwXIXRhEBA",
@@ -1344,7 +1623,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "RhQUnzTsJlk",
     "fallbackYoutubeId": "R1EvmwFk6Kc",
     "cover": "https://i.scdn.co/image/ab67616d00001e029f725d443ef5d8773e03b382",
-    "spotifyUrl": "https://open.spotify.com/track/4CFcBP6hbFpmUwXIXRhEBA"
+    "spotifyUrl": "https://open.spotify.com/track/4CFcBP6hbFpmUwXIXRhEBA",
+    "year": 2005,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0kX1QVjWfnKNakZkzDAkfS",
@@ -1354,7 +1636,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "fVkmrA3jqWk",
     "fallbackYoutubeId": "18Rc3hkrnXM",
     "cover": "https://i.scdn.co/image/ab67616d00001e023436c03a7a8a55ce29b06e30",
-    "spotifyUrl": "https://open.spotify.com/track/0kX1QVjWfnKNakZkzDAkfS"
+    "spotifyUrl": "https://open.spotify.com/track/0kX1QVjWfnKNakZkzDAkfS",
+    "year": 2010,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "0l1i3nJ4aDMk0inxnvzYTz",
@@ -1364,7 +1649,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "uuCFRaFWjwY",
     "fallbackYoutubeId": "_pkjkn3qZbM",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c5d1a94935357d8c7e61ed72",
-    "spotifyUrl": "https://open.spotify.com/track/0l1i3nJ4aDMk0inxnvzYTz"
+    "spotifyUrl": "https://open.spotify.com/track/0l1i3nJ4aDMk0inxnvzYTz",
+    "year": 2008,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7wW9scVNLYFLsmBb1yAUmS",
@@ -1374,7 +1662,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "NbyHNASFi6U",
     "fallbackYoutubeId": "MbLNj35qgf8",
     "cover": "https://i.scdn.co/image/ab67616d00001e0246a4f62d210c2cb02158eac7",
-    "spotifyUrl": "https://open.spotify.com/track/7wW9scVNLYFLsmBb1yAUmS"
+    "spotifyUrl": "https://open.spotify.com/track/7wW9scVNLYFLsmBb1yAUmS",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0Yzg5gttgeusAFIDCNPR77",
@@ -1384,7 +1675,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "tsO9qIM6B5M",
     "fallbackYoutubeId": "BKdPxsZZOWY",
     "cover": "https://i.scdn.co/image/ab67616d00001e02b75ee734580b41de38781916",
-    "spotifyUrl": "https://open.spotify.com/track/0Yzg5gttgeusAFIDCNPR77"
+    "spotifyUrl": "https://open.spotify.com/track/0Yzg5gttgeusAFIDCNPR77",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6AGXnSDmGrJ78K9NHN8AT1",
@@ -1404,7 +1698,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Ryjx5sL2ci0",
     "fallbackYoutubeId": "Gi2U8jKDosk",
     "cover": "https://i.scdn.co/image/ab67616d00001e02b144dfcd7668fb6fdf04fc16",
-    "spotifyUrl": "https://open.spotify.com/track/5WoIz3RtJAsdiDCHzOjo0c"
+    "spotifyUrl": "https://open.spotify.com/track/5WoIz3RtJAsdiDCHzOjo0c",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "43TMJ6GDPYBjbSmfethBMw",
@@ -1414,7 +1711,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "xJXbDLlGDWk",
     "fallbackYoutubeId": "R8GuUA28qp8",
     "cover": "https://i.scdn.co/image/ab67616d00001e0247e9d002a94d1f47f6eb691b",
-    "spotifyUrl": "https://open.spotify.com/track/43TMJ6GDPYBjbSmfethBMw"
+    "spotifyUrl": "https://open.spotify.com/track/43TMJ6GDPYBjbSmfethBMw",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "7M1J9w3VbFDTeuSu55cjoK",
@@ -1424,7 +1724,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "AdhUUgjZgbo",
     "fallbackYoutubeId": "VA81YmLNkwM",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bd0cc2b5b924da7b4f96dca4",
-    "spotifyUrl": "https://open.spotify.com/track/7M1J9w3VbFDTeuSu55cjoK"
+    "spotifyUrl": "https://open.spotify.com/track/7M1J9w3VbFDTeuSu55cjoK",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "37gPjpPYInDaAXHCQ5r4eL",
@@ -1434,7 +1737,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "36UXJ302R-g",
     "fallbackYoutubeId": "TofVxwrt9Co",
     "cover": "https://i.scdn.co/image/ab67616d00001e0233db6f605b3d439fc3469fea",
-    "spotifyUrl": "https://open.spotify.com/track/37gPjpPYInDaAXHCQ5r4eL"
+    "spotifyUrl": "https://open.spotify.com/track/37gPjpPYInDaAXHCQ5r4eL",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3PKEWXIkFwSJnlGdhjivCP",
@@ -1444,7 +1750,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "SUrbuJuP2hs",
     "fallbackYoutubeId": "-6dleqTJs0o",
     "cover": "https://i.scdn.co/image/ab67616d00001e02883ce888ede3c0bbaf4defa0",
-    "spotifyUrl": "https://open.spotify.com/track/3PKEWXIkFwSJnlGdhjivCP"
+    "spotifyUrl": "https://open.spotify.com/track/3PKEWXIkFwSJnlGdhjivCP",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7wgvQaE7R1iQpkWR9lojSA",
@@ -1454,7 +1763,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "QLUDWeBTixE",
     "fallbackYoutubeId": "2pd1UCd0xRI",
     "cover": "https://i.scdn.co/image/ab67616d00001e02091b23a653235f85fe9452b1",
-    "spotifyUrl": "https://open.spotify.com/track/7wgvQaE7R1iQpkWR9lojSA"
+    "spotifyUrl": "https://open.spotify.com/track/7wgvQaE7R1iQpkWR9lojSA",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0Pdyh8KpajPH3pdnOksgGF",
@@ -1464,7 +1776,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "oFv2d_wQ5N8",
     "fallbackYoutubeId": "Q4b7mj324sY",
     "cover": "https://i.scdn.co/image/ab67616d00001e029ccf1759d3a0afaf047544bc",
-    "spotifyUrl": "https://open.spotify.com/track/0Pdyh8KpajPH3pdnOksgGF"
+    "spotifyUrl": "https://open.spotify.com/track/0Pdyh8KpajPH3pdnOksgGF",
+    "year": 2001,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0BoQ5CVTYd9yJqHci2KxnI",
@@ -1481,10 +1796,13 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "title": "Look & Lak",
     "artist": "Roshan Prince",
     "durationSec": 245,
-    "youtubeId": "pGe99vE5FpA",
-    "fallbackYoutubeId": "fBD33u_qWNw",
+    "youtubeId": "fBD33u_qWNw",
+    "fallbackYoutubeId": "pGe99vE5FpA",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ab053b8182f2476c115208be",
-    "spotifyUrl": "https://open.spotify.com/track/6qmw0tuC8rOjaqht8DKMws"
+    "spotifyUrl": "https://open.spotify.com/track/6qmw0tuC8rOjaqht8DKMws",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "66uDnhLlHULqCXmk9BfY5l",
@@ -1504,7 +1822,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "lwMaqwGSfJo",
     "fallbackYoutubeId": "hlvbDjksdCg",
     "cover": "https://i.scdn.co/image/ab67616d00001e026cda0fe25ec17c76aef42e7d",
-    "spotifyUrl": "https://open.spotify.com/track/38aWQtWy2Y1JbaOxdNZ2UV"
+    "spotifyUrl": "https://open.spotify.com/track/38aWQtWy2Y1JbaOxdNZ2UV",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "musicbrainz"
   },
   {
     "id": "76S1cX9FLp2AkCLBNnVMsU",
@@ -1524,7 +1845,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "rrOZa91iO2s",
     "fallbackYoutubeId": "gttBsHQM4kM",
     "cover": "https://i.scdn.co/image/ab67616d00001e0265ce8c712e4fb894bc88461b",
-    "spotifyUrl": "https://open.spotify.com/track/49nyCtiklUSNz3zxHCX4T2"
+    "spotifyUrl": "https://open.spotify.com/track/49nyCtiklUSNz3zxHCX4T2",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "13aDdz82vNOyFFk2MqZ3jt",
@@ -1534,7 +1858,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "gwoaVMIiwjo",
     "fallbackYoutubeId": "91nj5w96Jw8",
     "cover": "https://i.scdn.co/image/ab67616d00001e02b37948225cc2f33b9239697d",
-    "spotifyUrl": "https://open.spotify.com/track/13aDdz82vNOyFFk2MqZ3jt"
+    "spotifyUrl": "https://open.spotify.com/track/13aDdz82vNOyFFk2MqZ3jt",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4H1sP4qqOYy4WXtfb0O3mz",
@@ -1564,7 +1891,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "YCU9PQDHf4o",
     "fallbackYoutubeId": "63napNeHe4g",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c3bcb88e3c60bc1513ea917e",
-    "spotifyUrl": "https://open.spotify.com/track/18omNi0C5yYqOMA7dXp9PD"
+    "spotifyUrl": "https://open.spotify.com/track/18omNi0C5yYqOMA7dXp9PD",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "535c54YODxrZ0PRfNozqGj",
@@ -1574,7 +1904,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "b_lHyhTRb-8",
     "fallbackYoutubeId": "J2H-2s2Iy-s",
     "cover": "https://i.scdn.co/image/ab67616d00001e02eabfb329832458588ae82d8a",
-    "spotifyUrl": "https://open.spotify.com/track/535c54YODxrZ0PRfNozqGj"
+    "spotifyUrl": "https://open.spotify.com/track/535c54YODxrZ0PRfNozqGj",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3ZJBsQMWvesJ6w8UqalKVL",
@@ -1584,7 +1917,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "3F2mwVDkWkk",
     "fallbackYoutubeId": "Xq6AmeFjldQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f45571957c63f11ecc55ca24",
-    "spotifyUrl": "https://open.spotify.com/track/3ZJBsQMWvesJ6w8UqalKVL"
+    "spotifyUrl": "https://open.spotify.com/track/3ZJBsQMWvesJ6w8UqalKVL",
+    "year": 2006,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1huXEQaepT21cd8boOiVsV",
@@ -1594,7 +1930,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "CkBFFl_-9aY",
     "fallbackYoutubeId": "49XkP7GWz3w",
     "cover": "https://i.scdn.co/image/ab67616d00001e0287b4677578b81e3b02b7d625",
-    "spotifyUrl": "https://open.spotify.com/track/1huXEQaepT21cd8boOiVsV"
+    "spotifyUrl": "https://open.spotify.com/track/1huXEQaepT21cd8boOiVsV",
+    "year": 2007,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "0517CdwlUoAReF6NFbORBP",
@@ -1604,7 +1943,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "2BDMenJJS0A",
     "fallbackYoutubeId": "iY7ZgqYbKME",
     "cover": "https://i.scdn.co/image/ab67616d00001e02907827dcd09e48c16dc6886e",
-    "spotifyUrl": "https://open.spotify.com/track/0517CdwlUoAReF6NFbORBP"
+    "spotifyUrl": "https://open.spotify.com/track/0517CdwlUoAReF6NFbORBP",
+    "year": 2019,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3ecGagskSMVwQNLCD8raun",
@@ -1614,17 +1956,23 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "BnrEBdflEBo",
     "fallbackYoutubeId": "O2WsSIk3ORQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e0211c3206186f22022d6f6cb05",
-    "spotifyUrl": "https://open.spotify.com/track/3ecGagskSMVwQNLCD8raun"
+    "spotifyUrl": "https://open.spotify.com/track/3ecGagskSMVwQNLCD8raun",
+    "year": 2009,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6KeDh9bQjdcIiNWYX4zPsI",
     "title": "Romeo - Feat. Takeover Ent",
-    "artist": "Jazzy B, Feat. Takeover Ent",
+    "artist": "Jazzy B, Takeover Ent",
     "durationSec": 229,
     "youtubeId": "K-XQP1VwYrY",
     "fallbackYoutubeId": "fiBym3vO0wM",
     "cover": "https://i.scdn.co/image/ab67616d00001e022c2da9c34310a0dcbc3bb667",
-    "spotifyUrl": "https://open.spotify.com/track/6KeDh9bQjdcIiNWYX4zPsI"
+    "spotifyUrl": "https://open.spotify.com/track/6KeDh9bQjdcIiNWYX4zPsI",
+    "year": 2004,
+    "era": "2000s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0Vc5zCEJJhs3rKXT8lt582",
@@ -1634,7 +1982,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "0fXlZ3vnQd0",
     "fallbackYoutubeId": "rW9_-dVCmrM",
     "cover": "https://i.scdn.co/image/ab67616d00001e0210c94c7cd311738c527ae46f",
-    "spotifyUrl": "https://open.spotify.com/track/0Vc5zCEJJhs3rKXT8lt582"
+    "spotifyUrl": "https://open.spotify.com/track/0Vc5zCEJJhs3rKXT8lt582",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0TjlY86f7HQ0cRGEBartUw",
@@ -1642,7 +1993,6 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "artist": "Amrinder Gill",
     "durationSec": 248,
     "youtubeId": "oaZp7H1uZmk",
-    "fallbackYoutubeId": "49XkP7GWz3w",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bb1e3019540d7f861ecf1c5d",
     "spotifyUrl": "https://open.spotify.com/track/0TjlY86f7HQ0cRGEBartUw"
   },
@@ -1654,7 +2004,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "eWjGh61Gacg",
     "fallbackYoutubeId": "lnCRYGpUFnA",
     "cover": "https://i.scdn.co/image/ab67616d00001e025bc83bbb015d5ca32841ddd7",
-    "spotifyUrl": "https://open.spotify.com/track/2RBkVQwpkDeYytMTQwjyTk"
+    "spotifyUrl": "https://open.spotify.com/track/2RBkVQwpkDeYytMTQwjyTk",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1UBtPgadqdMLgUOfvaSYGw",
@@ -1674,7 +2027,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "OIv0FLrbnGE",
     "fallbackYoutubeId": "iMd5EJVe6MA",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e57cfcc56579eadb19d4f336",
-    "spotifyUrl": "https://open.spotify.com/track/4QL3uGdj4WNW40o3Vq33sw"
+    "spotifyUrl": "https://open.spotify.com/track/4QL3uGdj4WNW40o3Vq33sw",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4fyR24BKznXBLNkK8LwWla",
@@ -1684,7 +2040,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Z4jHVYYh8Ow",
     "fallbackYoutubeId": "nCD2hj6zJEc",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d2ca4ba1030b7fefd8e53464",
-    "spotifyUrl": "https://open.spotify.com/track/4fyR24BKznXBLNkK8LwWla"
+    "spotifyUrl": "https://open.spotify.com/track/4fyR24BKznXBLNkK8LwWla",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2myTJFOpdvxkUYXzyvZh0m",
@@ -1694,7 +2053,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "_3v_fBoNQoQ",
     "fallbackYoutubeId": "m24pgl_c1G8",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e833116cfefc4b712ecb04f0",
-    "spotifyUrl": "https://open.spotify.com/track/2myTJFOpdvxkUYXzyvZh0m"
+    "spotifyUrl": "https://open.spotify.com/track/2myTJFOpdvxkUYXzyvZh0m",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4W5dcmzSFTITj6lOvGeVpP",
@@ -1704,7 +2066,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "kRVORNw4N7M",
     "fallbackYoutubeId": "q82NzXNossM",
     "cover": "https://i.scdn.co/image/ab67616d00001e0299b0c5765fd86ed30e94e321",
-    "spotifyUrl": "https://open.spotify.com/track/4W5dcmzSFTITj6lOvGeVpP"
+    "spotifyUrl": "https://open.spotify.com/track/4W5dcmzSFTITj6lOvGeVpP",
+    "year": 2020,
+    "era": "2020s",
+    "yearSource": "itunes"
   },
   {
     "id": "6QChlAbdiN8T1XqvbMmwHI",
@@ -1724,7 +2089,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "D5ElJlExdds",
     "fallbackYoutubeId": "DtZkIp0xhss",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ddb284831f713e2974f0a864",
-    "spotifyUrl": "https://open.spotify.com/track/4FQULZy2jUFW1tpbPNUaEn"
+    "spotifyUrl": "https://open.spotify.com/track/4FQULZy2jUFW1tpbPNUaEn",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "6S5ye6RnJq0oTxmCfyyAOu",
@@ -1734,7 +2102,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "wCh8HOLY4Tc",
     "fallbackYoutubeId": "qbSNaLRvsUk",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e5a357c8898c9dd20c3393ec",
-    "spotifyUrl": "https://open.spotify.com/track/6S5ye6RnJq0oTxmCfyyAOu"
+    "spotifyUrl": "https://open.spotify.com/track/6S5ye6RnJq0oTxmCfyyAOu",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3tI4s7uWjuWbmAOrhr9hYb",
@@ -1744,7 +2115,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "9e_yU0sBXM4",
     "fallbackYoutubeId": "dCmp56tSSmA",
     "cover": "https://i.scdn.co/image/ab67616d00001e02997f8818aec7449f5cbc5a38",
-    "spotifyUrl": "https://open.spotify.com/track/3tI4s7uWjuWbmAOrhr9hYb"
+    "spotifyUrl": "https://open.spotify.com/track/3tI4s7uWjuWbmAOrhr9hYb",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0ywDuuMIWIk8UASSyDUsHp",
@@ -1754,7 +2128,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "JQ3sd_TaQMg",
     "fallbackYoutubeId": "N9TdPdAxjlM",
     "cover": "https://i.scdn.co/image/ab67616d00001e02279009c6bc80aa6e40eec82d",
-    "spotifyUrl": "https://open.spotify.com/track/0ywDuuMIWIk8UASSyDUsHp"
+    "spotifyUrl": "https://open.spotify.com/track/0ywDuuMIWIk8UASSyDUsHp",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "1fTdBrLH6KqQkWeXAL4ewB",
@@ -1764,7 +2141,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "EpJk_dSpjVM",
     "fallbackYoutubeId": "2Q9pYLXXXok",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a068bdfe526ffeae70e80a9d",
-    "spotifyUrl": "https://open.spotify.com/track/1fTdBrLH6KqQkWeXAL4ewB"
+    "spotifyUrl": "https://open.spotify.com/track/1fTdBrLH6KqQkWeXAL4ewB",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "musicbrainz"
   },
   {
     "id": "7hgN2a0nNpmGslHnFmNrl3",
@@ -1774,7 +2154,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "ub1KYohsRzU",
     "fallbackYoutubeId": "0x7RlqiQ3Jc",
     "cover": "https://i.scdn.co/image/ab67616d00001e022469a986018a7c03eab4229f",
-    "spotifyUrl": "https://open.spotify.com/track/7hgN2a0nNpmGslHnFmNrl3"
+    "spotifyUrl": "https://open.spotify.com/track/7hgN2a0nNpmGslHnFmNrl3",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "45e8nIcJ2jUUFl3XQd7qiE",
@@ -1804,7 +2187,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "y3jVRNi-V5M",
     "fallbackYoutubeId": "2tAl2YwdSWQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e022317f776cff461790cba7222",
-    "spotifyUrl": "https://open.spotify.com/track/6fPrH7XDUtLRCNleI39bmf"
+    "spotifyUrl": "https://open.spotify.com/track/6fPrH7XDUtLRCNleI39bmf",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "328AFGrVD07umdLdeoTK25",
@@ -1824,7 +2210,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "2iOhmXRe6jQ",
     "fallbackYoutubeId": "jb82CgSQtS4",
     "cover": "https://i.scdn.co/image/ab67616d00001e02abd7940d6bad0b7047aa33b4",
-    "spotifyUrl": "https://open.spotify.com/track/3uUnSe8D9AqP8VE4zdEaUu"
+    "spotifyUrl": "https://open.spotify.com/track/3uUnSe8D9AqP8VE4zdEaUu",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "1xzxjqnT7mZb2Sh4HaG5tc",
@@ -1844,7 +2233,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "OGGHKpV01cs",
     "fallbackYoutubeId": "UQDHM4aXhb0",
     "cover": "https://i.scdn.co/image/ab67616d00001e026afa02e71278d1357abbdddd",
-    "spotifyUrl": "https://open.spotify.com/track/3WeWHtr8F2LlC7iGb63f3d"
+    "spotifyUrl": "https://open.spotify.com/track/3WeWHtr8F2LlC7iGb63f3d",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3aG683Rpt8usHLGHCmpqBY",
@@ -1854,7 +2246,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "6_RjqNWs5PY",
     "fallbackYoutubeId": "WVq1siHnPxI",
     "cover": "https://i.scdn.co/image/ab67616d00001e02997f8818aec7449f5cbc5a38",
-    "spotifyUrl": "https://open.spotify.com/track/3aG683Rpt8usHLGHCmpqBY"
+    "spotifyUrl": "https://open.spotify.com/track/3aG683Rpt8usHLGHCmpqBY",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0TrhI8za45cCSaPIOeWTio",
@@ -1874,7 +2269,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "s4madTXhfns",
     "fallbackYoutubeId": "g_m4RVHjfJ8",
     "cover": "https://i.scdn.co/image/ab67616d00001e0257cd61e193af74392718f290",
-    "spotifyUrl": "https://open.spotify.com/track/7C3cKOvdQhtLSKNCr54V5W"
+    "spotifyUrl": "https://open.spotify.com/track/7C3cKOvdQhtLSKNCr54V5W",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0O8wx0KeqnprsqUiao26VF",
@@ -1884,7 +2282,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "ORSJKRpoW10",
     "fallbackYoutubeId": "6lHQO2mM3WE",
     "cover": "https://i.scdn.co/image/ab67616d00001e02442b3cd6c0616f731938299e",
-    "spotifyUrl": "https://open.spotify.com/track/0O8wx0KeqnprsqUiao26VF"
+    "spotifyUrl": "https://open.spotify.com/track/0O8wx0KeqnprsqUiao26VF",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "151QqmugOV75G6zIBO9yVe",
@@ -1894,7 +2295,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "74O53bWR6IY",
     "fallbackYoutubeId": "kdbqA4W0TZc",
     "cover": "https://i.scdn.co/image/ab67616d00001e0273b980f5d169252b96dc8a97",
-    "spotifyUrl": "https://open.spotify.com/track/151QqmugOV75G6zIBO9yVe"
+    "spotifyUrl": "https://open.spotify.com/track/151QqmugOV75G6zIBO9yVe",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "1Z1sf7uegnRDjhZP2FMsTI",
@@ -1904,7 +2308,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "TcVaN7x9GM8",
     "fallbackYoutubeId": "uOEPLYpp9ZY",
     "cover": "https://i.scdn.co/image/ab67616d00001e0265ce8c712e4fb894bc88461b",
-    "spotifyUrl": "https://open.spotify.com/track/1Z1sf7uegnRDjhZP2FMsTI"
+    "spotifyUrl": "https://open.spotify.com/track/1Z1sf7uegnRDjhZP2FMsTI",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4TQY66VdqsvaKReFiCi7sn",
@@ -1914,7 +2321,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "fB15QJmX7GM",
     "fallbackYoutubeId": "vQ1pe2z04U8",
     "cover": "https://i.scdn.co/image/ab67616d00001e02145a158c448c8bceab5d2c15",
-    "spotifyUrl": "https://open.spotify.com/track/4TQY66VdqsvaKReFiCi7sn"
+    "spotifyUrl": "https://open.spotify.com/track/4TQY66VdqsvaKReFiCi7sn",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "2yUzlPREDMb41AtpfXL0iK",
@@ -1944,7 +2354,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "klzyuLXNsGE",
     "fallbackYoutubeId": "vV-ZNEK8YRY",
     "cover": "https://i.scdn.co/image/ab67616d00001e0222287a5cc976690b88259bab",
-    "spotifyUrl": "https://open.spotify.com/track/1bmrIYnKHtJSgjlPqZ08zP"
+    "spotifyUrl": "https://open.spotify.com/track/1bmrIYnKHtJSgjlPqZ08zP",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "11KxVfcdkKhhSUP492Mlel",
@@ -1974,7 +2387,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "pnMQLrS5sTE",
     "fallbackYoutubeId": "VTDL3JLR7pE",
     "cover": "https://i.scdn.co/image/ab67616d00001e0222287a5cc976690b88259bab",
-    "spotifyUrl": "https://open.spotify.com/track/1VWKE1mEA5V1Y61fzJI6rg"
+    "spotifyUrl": "https://open.spotify.com/track/1VWKE1mEA5V1Y61fzJI6rg",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1xoaYXubCWBCHy86gKibiu",
@@ -1984,7 +2400,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "wnZZJiyPzb0",
     "fallbackYoutubeId": "K5SwsA3kYY4",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e817f1342f6b1aeaac0c6313",
-    "spotifyUrl": "https://open.spotify.com/track/1xoaYXubCWBCHy86gKibiu"
+    "spotifyUrl": "https://open.spotify.com/track/1xoaYXubCWBCHy86gKibiu",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3jBBHlBjkAcfwq9R49O5ar",
@@ -1994,7 +2413,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Gdirl0rJ4Zk",
     "fallbackYoutubeId": "UMgCQtVl6Ig",
     "cover": "https://i.scdn.co/image/ab67616d00001e0274b90e5ff338c9858e73dd79",
-    "spotifyUrl": "https://open.spotify.com/track/3jBBHlBjkAcfwq9R49O5ar"
+    "spotifyUrl": "https://open.spotify.com/track/3jBBHlBjkAcfwq9R49O5ar",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "377GChk68wFN4vwL5xUTEy",
@@ -2004,7 +2426,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "YEf_hnXBbyI",
     "fallbackYoutubeId": "wSOnIVKh6gU",
     "cover": "https://i.scdn.co/image/ab67616d00001e02b75ee734580b41de38781916",
-    "spotifyUrl": "https://open.spotify.com/track/377GChk68wFN4vwL5xUTEy"
+    "spotifyUrl": "https://open.spotify.com/track/377GChk68wFN4vwL5xUTEy",
+    "year": 2011,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6HGoVbCUr63SgU3TjxEVj6",
@@ -2014,7 +2439,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "pfVODjDBFxU",
     "fallbackYoutubeId": "sJfR4UswX2k",
     "cover": "https://i.scdn.co/image/ab67616d00001e02164d4ac3f3747a4f873ed5f0",
-    "spotifyUrl": "https://open.spotify.com/track/6HGoVbCUr63SgU3TjxEVj6"
+    "spotifyUrl": "https://open.spotify.com/track/6HGoVbCUr63SgU3TjxEVj6",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6PFgSe9uSRGd353rwKP5Hf",
@@ -2024,7 +2452,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "pGe99vE5FpA",
     "fallbackYoutubeId": "fBD33u_qWNw",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d82af7f09dec0b408938f394",
-    "spotifyUrl": "https://open.spotify.com/track/6PFgSe9uSRGd353rwKP5Hf"
+    "spotifyUrl": "https://open.spotify.com/track/6PFgSe9uSRGd353rwKP5Hf",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "2OR2NEjOXdX7UxNHCtvf0u",
@@ -2034,27 +2465,35 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "yWqNmt8AtfA",
     "fallbackYoutubeId": "ZqlDn0PPFJ0",
     "cover": "https://i.scdn.co/image/ab67616d00001e02076d15342090c8c7d6f0ef03",
-    "spotifyUrl": "https://open.spotify.com/track/2OR2NEjOXdX7UxNHCtvf0u"
+    "spotifyUrl": "https://open.spotify.com/track/2OR2NEjOXdX7UxNHCtvf0u",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "55ROp0ffHvwVGA5hKx37y2",
     "title": "Bhugi",
     "artist": "Jatinder Shah, Diljit Dosanjh",
-    "durationSec": 313,
-    "youtubeId": "WuHl5dZXuZc",
-    "fallbackYoutubeId": "CEbB9kdu8ng",
+    "durationSec": 156,
+    "youtubeId": "uzIyI82awsc",
     "cover": "https://i.scdn.co/image/ab67616d00001e0286d62199243aa696fc392d00",
-    "spotifyUrl": "https://open.spotify.com/track/55ROp0ffHvwVGA5hKx37y2"
+    "spotifyUrl": "https://open.spotify.com/track/55ROp0ffHvwVGA5hKx37y2",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2r6BuZUXaAxsNLtEx9pGVF",
     "title": "Khair Mangdi",
-    "artist": "Bilal Saeed, Dr Zeus & Young Fateh, Bilal Saeed, Dr Zeus, Young Fateh",
+    "artist": "Bilal Saeed, Dr Zeus, Young Fateh",
     "durationSec": 235,
     "youtubeId": "wN3ROG-no7I",
     "fallbackYoutubeId": "dMByhaezv9A",
     "cover": "https://i.scdn.co/image/ab67616d00001e027f896d8e491af883c51e6d75",
-    "spotifyUrl": "https://open.spotify.com/track/2r6BuZUXaAxsNLtEx9pGVF"
+    "spotifyUrl": "https://open.spotify.com/track/2r6BuZUXaAxsNLtEx9pGVF",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7m4Zte4sSwG73QwBsjC4P6",
@@ -2064,7 +2503,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "BUL-xhLt3DM",
     "fallbackYoutubeId": "MFbWt4HJ5vQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e02cc73eccb22d574ac79323a1f",
-    "spotifyUrl": "https://open.spotify.com/track/7m4Zte4sSwG73QwBsjC4P6"
+    "spotifyUrl": "https://open.spotify.com/track/7m4Zte4sSwG73QwBsjC4P6",
+    "year": 2017,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "2lEnfsBNEiCTPEopIccpVe",
@@ -2074,7 +2516,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "J7_r6yxF89I",
     "fallbackYoutubeId": "-xMpZ1KxiH0",
     "cover": "https://i.scdn.co/image/ab67616d00001e02078705ea72c54dd2a42f1010",
-    "spotifyUrl": "https://open.spotify.com/track/2lEnfsBNEiCTPEopIccpVe"
+    "spotifyUrl": "https://open.spotify.com/track/2lEnfsBNEiCTPEopIccpVe",
+    "year": 2022,
+    "era": "2020s",
+    "yearSource": "itunes"
   },
   {
     "id": "6hDgLyKlsK36rYv3YXb0XB",
@@ -2084,7 +2529,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "hrV6qvJ_Rto",
     "fallbackYoutubeId": "YvYOuCv-AI8",
     "cover": "https://i.scdn.co/image/ab67616d00001e022095fa5446d22e7cff6085f7",
-    "spotifyUrl": "https://open.spotify.com/track/6hDgLyKlsK36rYv3YXb0XB"
+    "spotifyUrl": "https://open.spotify.com/track/6hDgLyKlsK36rYv3YXb0XB",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "0koCvqji2k9Me2QJSjCzds",
@@ -2094,7 +2542,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Ffs-tQd5Ihs",
     "fallbackYoutubeId": "zelLWU6g5ao",
     "cover": "https://i.scdn.co/image/ab67616d00001e0233f89bc08b2d9cda09a857a1",
-    "spotifyUrl": "https://open.spotify.com/track/0koCvqji2k9Me2QJSjCzds"
+    "spotifyUrl": "https://open.spotify.com/track/0koCvqji2k9Me2QJSjCzds",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0QHEWicUbdyWuHsMcVd1Ka",
@@ -2104,7 +2555,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "x8F5dz8kv1w",
     "fallbackYoutubeId": "nHkfshv7OKc",
     "cover": "https://i.scdn.co/image/ab67616d00001e024ba2466aa6c47a2a87afd079",
-    "spotifyUrl": "https://open.spotify.com/track/0QHEWicUbdyWuHsMcVd1Ka"
+    "spotifyUrl": "https://open.spotify.com/track/0QHEWicUbdyWuHsMcVd1Ka",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6vehOXDA0LRsCa4bk6d5qP",
@@ -2114,7 +2568,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "5Gowkz2BaUM",
     "fallbackYoutubeId": "empMbKhtoz0",
     "cover": "https://i.scdn.co/image/ab67616d00001e023a88950eec4a31241c539540",
-    "spotifyUrl": "https://open.spotify.com/track/6vehOXDA0LRsCa4bk6d5qP"
+    "spotifyUrl": "https://open.spotify.com/track/6vehOXDA0LRsCa4bk6d5qP",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1B5D51wDedzm68VnAEcH0a",
@@ -2124,7 +2581,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "l9HunB14zg8",
     "fallbackYoutubeId": "VFNk9LLTeT4",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ceddc7818a765522789732fa",
-    "spotifyUrl": "https://open.spotify.com/track/1B5D51wDedzm68VnAEcH0a"
+    "spotifyUrl": "https://open.spotify.com/track/1B5D51wDedzm68VnAEcH0a",
+    "year": 2019,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "3b5nizka1oGpQiOWtMMIC8",
@@ -2134,7 +2594,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Doo1T5WabEU",
     "fallbackYoutubeId": "bo19S7YRhWs",
     "cover": "https://i.scdn.co/image/ab67616d00001e02ecdddbfde15bc99b5bedffd4",
-    "spotifyUrl": "https://open.spotify.com/track/3b5nizka1oGpQiOWtMMIC8"
+    "spotifyUrl": "https://open.spotify.com/track/3b5nizka1oGpQiOWtMMIC8",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "01X09TTUbyJWQPlv28gUss",
@@ -2144,7 +2607,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "PjTU0DmBWiU",
     "fallbackYoutubeId": "fSj0DCLi1Zc",
     "cover": "https://i.scdn.co/image/ab67616d00001e024b9f5a8023b9b978ea782a09",
-    "spotifyUrl": "https://open.spotify.com/track/01X09TTUbyJWQPlv28gUss"
+    "spotifyUrl": "https://open.spotify.com/track/01X09TTUbyJWQPlv28gUss",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0BymvTMaTyh7TQAB4hOMZt",
@@ -2154,7 +2620,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "q5qGCiVV8y4",
     "fallbackYoutubeId": "vxwtp4fx0Xo",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d368814c2043aba5ed834d21",
-    "spotifyUrl": "https://open.spotify.com/track/0BymvTMaTyh7TQAB4hOMZt"
+    "spotifyUrl": "https://open.spotify.com/track/0BymvTMaTyh7TQAB4hOMZt",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "musicbrainz"
   },
   {
     "id": "46EwLoAHSeOU2GsVakM9Se",
@@ -2164,7 +2633,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "ZtFjx3-gRkY",
     "fallbackYoutubeId": "AmhxLz9gwvI",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e73611124d93294140062a66",
-    "spotifyUrl": "https://open.spotify.com/track/46EwLoAHSeOU2GsVakM9Se"
+    "spotifyUrl": "https://open.spotify.com/track/46EwLoAHSeOU2GsVakM9Se",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1RGBclvMIhSbsZsjnUE5rr",
@@ -2174,7 +2646,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "ULbgRLSvtHI",
     "fallbackYoutubeId": "h7ZxZiey-S4",
     "cover": "https://i.scdn.co/image/ab67616d00001e02df1151b143fce6ec9b49549e",
-    "spotifyUrl": "https://open.spotify.com/track/1RGBclvMIhSbsZsjnUE5rr"
+    "spotifyUrl": "https://open.spotify.com/track/1RGBclvMIhSbsZsjnUE5rr",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "2UBsf0kqNdZbvMYHCV4n0n",
@@ -2184,7 +2659,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "4GYFmXpvJTU",
     "fallbackYoutubeId": "v0T4NovMaTQ",
     "cover": "https://i.scdn.co/image/ab67616d00001e02fd70eee81e5f9edb25a1e1b1",
-    "spotifyUrl": "https://open.spotify.com/track/2UBsf0kqNdZbvMYHCV4n0n"
+    "spotifyUrl": "https://open.spotify.com/track/2UBsf0kqNdZbvMYHCV4n0n",
+    "year": 2020,
+    "era": "2020s",
+    "yearSource": "itunes"
   },
   {
     "id": "1ssPaLKCYRbDOCTyds8GQp",
@@ -2194,7 +2672,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "D--rQj49heE",
     "fallbackYoutubeId": "ghsQV0GOi-U",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e57cfcc56579eadb19d4f336",
-    "spotifyUrl": "https://open.spotify.com/track/1ssPaLKCYRbDOCTyds8GQp"
+    "spotifyUrl": "https://open.spotify.com/track/1ssPaLKCYRbDOCTyds8GQp",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6gMab3hSZu5ZikM0wt4YTf",
@@ -2204,7 +2685,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "OYg1sc3fD4k",
     "fallbackYoutubeId": "n66O6ePIVTs",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d5491175518155fa856a948c",
-    "spotifyUrl": "https://open.spotify.com/track/6gMab3hSZu5ZikM0wt4YTf"
+    "spotifyUrl": "https://open.spotify.com/track/6gMab3hSZu5ZikM0wt4YTf",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5R1WyFcSEkDARtEx92oftS",
@@ -2214,7 +2698,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "uaCYeQ9FtSI",
     "fallbackYoutubeId": "ak-QCx2yDm8",
     "cover": "https://i.scdn.co/image/ab67616d00001e029dc14840ee9631cef8ce496f",
-    "spotifyUrl": "https://open.spotify.com/track/5R1WyFcSEkDARtEx92oftS"
+    "spotifyUrl": "https://open.spotify.com/track/5R1WyFcSEkDARtEx92oftS",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1ZaeaGLhFSckG8sv1y7AWk",
@@ -2224,7 +2711,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "G0Hx6uN2AJE",
     "fallbackYoutubeId": "-uta_ywYl4k",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e2a9524ac996a30aad51b07c",
-    "spotifyUrl": "https://open.spotify.com/track/1ZaeaGLhFSckG8sv1y7AWk"
+    "spotifyUrl": "https://open.spotify.com/track/1ZaeaGLhFSckG8sv1y7AWk",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "7AzGdpVORzfYNSU2VTXQCq",
@@ -2234,7 +2724,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "XBVL9mJeae8",
     "fallbackYoutubeId": "nK-Lt-4JluI",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a10b1cca9cbf8f39f3542268",
-    "spotifyUrl": "https://open.spotify.com/track/7AzGdpVORzfYNSU2VTXQCq"
+    "spotifyUrl": "https://open.spotify.com/track/7AzGdpVORzfYNSU2VTXQCq",
+    "year": 2020,
+    "era": "2020s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3d5vUf4LKdhyYmEQujciCf",
@@ -2244,7 +2737,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Q5vOAnTwOCA",
     "fallbackYoutubeId": "39sIQASeQhU",
     "cover": "https://i.scdn.co/image/ab67616d00001e029402b44bc7bdff9dfa8122d9",
-    "spotifyUrl": "https://open.spotify.com/track/3d5vUf4LKdhyYmEQujciCf"
+    "spotifyUrl": "https://open.spotify.com/track/3d5vUf4LKdhyYmEQujciCf",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "4qhU1lAxys4UVlHHQeFr6J",
@@ -2254,7 +2750,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "CiyAA_xraSo",
     "fallbackYoutubeId": "6jmAo0O9A1A",
     "cover": "https://i.scdn.co/image/ab67616d00001e0292cc8d50313d609bfd060a70",
-    "spotifyUrl": "https://open.spotify.com/track/4qhU1lAxys4UVlHHQeFr6J"
+    "spotifyUrl": "https://open.spotify.com/track/4qhU1lAxys4UVlHHQeFr6J",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0zoe2oufvamhgeAmG2UCZt",
@@ -2264,7 +2763,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "pvKLiTEbFEU",
     "fallbackYoutubeId": "KUyAL9n_qXE",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d5491175518155fa856a948c",
-    "spotifyUrl": "https://open.spotify.com/track/0zoe2oufvamhgeAmG2UCZt"
+    "spotifyUrl": "https://open.spotify.com/track/0zoe2oufvamhgeAmG2UCZt",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4t77OsiudWy4timV32lPa2",
@@ -2274,7 +2776,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "bqGtrvcR5ls",
     "fallbackYoutubeId": "cfBLtdg5lYY",
     "cover": "https://i.scdn.co/image/ab67616d00001e029c4764e50a5a70102694e4b8",
-    "spotifyUrl": "https://open.spotify.com/track/4t77OsiudWy4timV32lPa2"
+    "spotifyUrl": "https://open.spotify.com/track/4t77OsiudWy4timV32lPa2",
+    "year": 2017,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6N4TjPeZi4S9jpayOpRX2h",
@@ -2284,7 +2789,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "FVPdfPhXmR0",
     "fallbackYoutubeId": "lUaPEouV36A",
     "cover": "https://i.scdn.co/image/ab67616d00001e021c83445968519b4a93cc1317",
-    "spotifyUrl": "https://open.spotify.com/track/6N4TjPeZi4S9jpayOpRX2h"
+    "spotifyUrl": "https://open.spotify.com/track/6N4TjPeZi4S9jpayOpRX2h",
+    "year": 2017,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6jCjf4bzqDCfPci6NmZmyz",
@@ -2304,7 +2812,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "dGwau9Vcc0o",
     "fallbackYoutubeId": "UZvbNUDSs4w",
     "cover": "https://i.scdn.co/image/ab67616d00001e02c6ab9aa3ce359c8bc3419300",
-    "spotifyUrl": "https://open.spotify.com/track/7DYTrc52L7wIXod0wos05Z"
+    "spotifyUrl": "https://open.spotify.com/track/7DYTrc52L7wIXod0wos05Z",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "6aC5slNq9m0IHbnjrS2t74",
@@ -2324,7 +2835,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "zR1WMrMDUVU",
     "fallbackYoutubeId": "vbloSP2EF9Q",
     "cover": "https://i.scdn.co/image/ab67616d00001e0267896f85f5e315f3120ef65c",
-    "spotifyUrl": "https://open.spotify.com/track/4nDBAwrs0YiblseCYtLOhb"
+    "spotifyUrl": "https://open.spotify.com/track/4nDBAwrs0YiblseCYtLOhb",
+    "year": 2008,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "6M1afnInpvcuXSEs9CH8GG",
@@ -2334,7 +2848,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "zxlR20V4NFQ",
     "fallbackYoutubeId": "qTqrgjcDckI",
     "cover": "https://i.scdn.co/image/ab67616d00001e02e57cfcc56579eadb19d4f336",
-    "spotifyUrl": "https://open.spotify.com/track/6M1afnInpvcuXSEs9CH8GG"
+    "spotifyUrl": "https://open.spotify.com/track/6M1afnInpvcuXSEs9CH8GG",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0b6iWM9jICQ8RA6KXvAS8C",
@@ -2344,7 +2861,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "VO7Vu207-e8",
     "fallbackYoutubeId": "va0grSM6o5k",
     "cover": "https://i.scdn.co/image/ab67616d00001e0202245832279afbe2f8a688b4",
-    "spotifyUrl": "https://open.spotify.com/track/0b6iWM9jICQ8RA6KXvAS8C"
+    "spotifyUrl": "https://open.spotify.com/track/0b6iWM9jICQ8RA6KXvAS8C",
+    "year": 2019,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "3OhyYFXr9EDgQcOW1SqCKS",
@@ -2354,7 +2874,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "6x8HVdS_TJs",
     "fallbackYoutubeId": "T5ToG2GIjZw",
     "cover": "https://i.scdn.co/image/ab67616d00001e02b6c681dcfe4398b523bc2bbe",
-    "spotifyUrl": "https://open.spotify.com/track/3OhyYFXr9EDgQcOW1SqCKS"
+    "spotifyUrl": "https://open.spotify.com/track/3OhyYFXr9EDgQcOW1SqCKS",
+    "year": 2012,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "75HE0EDpAfKQhwCsezAyhO",
@@ -2364,7 +2887,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "Tz97eUD5xa8",
     "fallbackYoutubeId": "UlR_FAEKaQ4",
     "cover": "https://i.scdn.co/image/ab67616d00001e0267150c91da17f3159535cea2",
-    "spotifyUrl": "https://open.spotify.com/track/75HE0EDpAfKQhwCsezAyhO"
+    "spotifyUrl": "https://open.spotify.com/track/75HE0EDpAfKQhwCsezAyhO",
+    "year": 1999,
+    "era": "1990s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "25PTyUhJiOd1aUcnNJTZeZ",
@@ -2374,7 +2900,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "FjG737pmEcQ",
     "fallbackYoutubeId": "cUFO7jPGOQE",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f6f0524e22bda581e861760b",
-    "spotifyUrl": "https://open.spotify.com/track/25PTyUhJiOd1aUcnNJTZeZ"
+    "spotifyUrl": "https://open.spotify.com/track/25PTyUhJiOd1aUcnNJTZeZ",
+    "year": 2005,
+    "era": "2000s",
+    "yearSource": "itunes"
   },
   {
     "id": "1jlwr8478rZsip1k4LT273",
@@ -2394,7 +2923,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "VE-ajsY7vBA",
     "fallbackYoutubeId": "3tLtX1gj-Tk",
     "cover": "https://i.scdn.co/image/ab67616d00001e02810e8554fd9a05e47e627b04",
-    "spotifyUrl": "https://open.spotify.com/track/1F2TTPu14QkR1MvfqSgW6X"
+    "spotifyUrl": "https://open.spotify.com/track/1F2TTPu14QkR1MvfqSgW6X",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "0cS1OILW7UExODiTLvHaJ1",
@@ -2414,7 +2946,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "8Ss0WwM553U",
     "fallbackYoutubeId": "eK39cVKEcno",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a02981caa14ae625c74ba12a",
-    "spotifyUrl": "https://open.spotify.com/track/1Vil6d4tGn1arLqPIrhQYo"
+    "spotifyUrl": "https://open.spotify.com/track/1Vil6d4tGn1arLqPIrhQYo",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "6OKZguZyiaexR0Znw0vgW4",
@@ -2444,7 +2979,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "ZFybffBA8Oc",
     "fallbackYoutubeId": "6tpLUszWs9M",
     "cover": "https://i.scdn.co/image/ab67616d00001e02363123127b0d42b5fea670e8",
-    "spotifyUrl": "https://open.spotify.com/track/1uVPL4PTZdTQG71jwKMhVn"
+    "spotifyUrl": "https://open.spotify.com/track/1uVPL4PTZdTQG71jwKMhVn",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0ND8NmDu2rLY1JWsxoEPM6",
@@ -2459,7 +2997,7 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
   {
     "id": "48X3haEhOIj7JuBDe1vMTH",
     "title": "Girl Ok",
-    "artist": "Sukh-E Muzical Doctorz, A-Kay",
+    "artist": "Sukh-E Muzical Doctorz, A Kay",
     "durationSec": 205,
     "youtubeId": "aufRAEhe1dM",
     "fallbackYoutubeId": "MvERCNBUmBA",
@@ -2474,17 +3012,20 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "NyEjMw1-5JQ",
     "fallbackYoutubeId": "k65wjOdX304",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f94e32e44d1bd9385f5c974d",
-    "spotifyUrl": "https://open.spotify.com/track/22V9HHpqwnxnGEzryush0l"
+    "spotifyUrl": "https://open.spotify.com/track/22V9HHpqwnxnGEzryush0l",
+    "year": 2015,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
-    "id": "spotify:local:::Khoon+Vich+Garmi+Gary+Hothi+ft+Yo+Yo+Honey+Singh:167",
+    "id": "khoon-vich-garmi-gary-hothi",
     "title": "Khoon Vich Garmi",
-    "artist": "Gary Hothi ft Yo Yo Honey Singh",
+    "artist": "Gary Hothi, Yo Yo Honey Singh",
     "durationSec": 168,
     "youtubeId": "r3kOnYAlZFQ",
     "fallbackYoutubeId": "WF7-qAbkT1U",
-    "cover": "",
-    "spotifyUrl": "https://open.spotify.com/track/spotify:local:::Khoon+Vich+Garmi+Gary+Hothi+ft+Yo+Yo+Honey+Singh:167"
+    "cover": "https://i.ytimg.com/vi/r3kOnYAlZFQ/hqdefault.jpg",
+    "spotifyUrl": "https://open.spotify.com/search/Khoon%20Vich%20Garmi%20Gary%20Hothi"
   },
   {
     "id": "3r8BUzdry4UNYZnjSQAgM7",
@@ -2494,7 +3035,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "7pgZCzhODRI",
     "fallbackYoutubeId": "MERpesCOCRw",
     "cover": "https://i.scdn.co/image/ab67616d00001e020b5ad1394d07bf50dce2324e",
-    "spotifyUrl": "https://open.spotify.com/track/3r8BUzdry4UNYZnjSQAgM7"
+    "spotifyUrl": "https://open.spotify.com/track/3r8BUzdry4UNYZnjSQAgM7",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   },
   {
     "id": "1YIpi9FrVSr1wpzKNukm3J",
@@ -2514,7 +3058,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "AJTJTNP3WME",
     "fallbackYoutubeId": "1ElgJjula7k",
     "cover": "https://i.scdn.co/image/ab67616d00001e024d6a9b5e6f54999d2e2892d4",
-    "spotifyUrl": "https://open.spotify.com/track/17ElchRiDVSnGyeiLIzZne"
+    "spotifyUrl": "https://open.spotify.com/track/17ElchRiDVSnGyeiLIzZne",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "31QKoSY5lKsjTmaiIVKp0F",
@@ -2534,7 +3081,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "aM28KOCXi28",
     "fallbackYoutubeId": "EgE8o2ml9RE",
     "cover": "https://i.scdn.co/image/ab67616d00001e02bb6cbc647441e03bcec3e31d",
-    "spotifyUrl": "https://open.spotify.com/track/6vPiqCtT5f1SDQriwbpwsZ"
+    "spotifyUrl": "https://open.spotify.com/track/6vPiqCtT5f1SDQriwbpwsZ",
+    "year": 2014,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "5BCmyRjZJdvOy0ygJ7TbGe",
@@ -2544,7 +3094,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "CNQ7g378j5g",
     "fallbackYoutubeId": "qhK6QGHl3OM",
     "cover": "https://i.scdn.co/image/ab67616d00001e0225def28a7273aa7e936728a2",
-    "spotifyUrl": "https://open.spotify.com/track/5BCmyRjZJdvOy0ygJ7TbGe"
+    "spotifyUrl": "https://open.spotify.com/track/5BCmyRjZJdvOy0ygJ7TbGe",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "1CA0MnS4RnCgZUOkINTABC",
@@ -2554,7 +3107,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "z-7oXP8Jaro",
     "fallbackYoutubeId": "Vojk5ELwsqI",
     "cover": "https://i.scdn.co/image/ab67616d00001e0286d62199243aa696fc392d00",
-    "spotifyUrl": "https://open.spotify.com/track/1CA0MnS4RnCgZUOkINTABC"
+    "spotifyUrl": "https://open.spotify.com/track/1CA0MnS4RnCgZUOkINTABC",
+    "year": 2013,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "0a3UL8Jd2XfVNPGo3B2vMe",
@@ -2574,7 +3130,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "WuHl5dZXuZc",
     "fallbackYoutubeId": "t6vm8h5BDxo",
     "cover": "https://i.scdn.co/image/ab67616d00001e027adb1283ad90a92ad13e3b10",
-    "spotifyUrl": "https://open.spotify.com/track/2wJrXt4ysLBry4GAkgmDpy"
+    "spotifyUrl": "https://open.spotify.com/track/2wJrXt4ysLBry4GAkgmDpy",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "4MJ2M6nSAgX6Gza2ZYTtwm",
@@ -2584,7 +3143,10 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "TrDwB56Izgs",
     "fallbackYoutubeId": "h8L2JfZuIxE",
     "cover": "https://i.scdn.co/image/ab67616d00001e02eccc7874809ba90da8c28140",
-    "spotifyUrl": "https://open.spotify.com/track/4MJ2M6nSAgX6Gza2ZYTtwm"
+    "spotifyUrl": "https://open.spotify.com/track/4MJ2M6nSAgX6Gza2ZYTtwm",
+    "year": 2018,
+    "era": "2010s",
+    "yearSource": "itunes+musicbrainz"
   },
   {
     "id": "70z8sPwQJzcUtwUhKstRpr",
@@ -2594,6 +3156,9 @@ export const PUNJABI_RETRO_TRACKS: Track[] = [
     "youtubeId": "pWMO30n5SHA",
     "fallbackYoutubeId": "_JWbBnzhCj8",
     "cover": "https://i.scdn.co/image/ab67616d00001e02f2a518c560feac086c8f6b04",
-    "spotifyUrl": "https://open.spotify.com/track/70z8sPwQJzcUtwUhKstRpr"
+    "spotifyUrl": "https://open.spotify.com/track/70z8sPwQJzcUtwUhKstRpr",
+    "year": 2016,
+    "era": "2010s",
+    "yearSource": "itunes"
   }
 ];
