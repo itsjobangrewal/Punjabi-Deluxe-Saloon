@@ -58,8 +58,8 @@ best-effort:
 
 - Media Session metadata/controls, so lock-screen and Control Centre
   controls work while playback is alive
-- Picture-in-Picture where the browser supports it, so the video can
-  float while you use other apps
+- No Picture-in-Picture button: browsers block PiP for cross-origin
+  YouTube embeds, so the control was removed rather than left dead
 - Audio-session hints so playback is treated as media, not incidental sound
 
 If you need guaranteed screen-off listening, use the Spotify playlist

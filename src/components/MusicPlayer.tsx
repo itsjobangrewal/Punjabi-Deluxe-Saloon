@@ -786,34 +786,6 @@ export function MusicPlayer({ lang }: MusicPlayerProps) {
     [updatePlayQueue],
   );
 
-  /**
-   * Picture-in-picture attempt. Honest limit: the YouTube player is a
-   * cross-origin iframe, so requestPictureInPicture is usually unavailable
-   * (notably iOS Safari); we try the iframe/video element if the browser
-   * exposes it and otherwise show a graceful message.
-   */
-  const handlePictureInPicture = useCallback(async () => {
-    try {
-      const doc = document as Document & {
-        pictureInPictureElement?: Element | null;
-        exitPictureInPicture?: () => Promise<void>;
-      };
-      if (doc.pictureInPictureElement && doc.exitPictureInPicture) {
-        await doc.exitPictureInPicture();
-        return;
-      }
-      const candidate = ytWrapRef.current?.querySelector('iframe, video') as
-        | (Element & { requestPictureInPicture?: () => Promise<unknown> })
-        | null;
-      if (candidate?.requestPictureInPicture) {
-        await candidate.requestPictureInPicture();
-        return;
-      }
-      throw new Error('PiP unavailable');
-    } catch {
-      setPanelFeedback(tr('pipUnavailable'));
-    }
-  }, [tr]);
 
   useEffect(() => {
     if (tracks.length === 0) return;
@@ -1426,13 +1398,6 @@ export function MusicPlayer({ lang }: MusicPlayerProps) {
                   className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/85 transition enabled:hover:bg-white/20 disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-white"
                 >
                   {tr('shareFavourites')} ({favouriteIds.length})
-                </button>
-                <button
-                  type="button"
-                  onClick={() => void handlePictureInPicture()}
-                  className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/85 transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-white"
-                >
-                  {tr('pictureInPicture')}
                 </button>
               </div>
             </div>
